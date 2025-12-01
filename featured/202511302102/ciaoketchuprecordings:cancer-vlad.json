@@ -1,0 +1,25 @@
+{
+    "Álbum": "Cancer / Vlad",
+    "URL": "https://ciaoketchuprecordings.bandcamp.com/album/cancer-vlad",
+    "Artista": "The Vultures",
+    "Editora": "Ciao Ketchup Recordings",
+    "Palavras Chave": [
+        "ALL",
+        "Alternative",
+        "London"
+    ],
+    "Preço": "1.40 GBP",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Cancer",
+            "URL": "https://ciaoketchuprecordings.bandcamp.com/track/cancer"
+        },
+        {
+            "Número": 2,
+            "Título": "Vlad",
+            "URL": "https://ciaoketchuprecordings.bandcamp.com/track/vlad-2"
+        }
+    ]
+}

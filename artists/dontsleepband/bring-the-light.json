@@ -1,0 +1,33 @@
+{
+    "Álbum": "Bring The Light",
+    "URL": "https://dontsleepband.bandcamp.com/album/bring-the-light",
+    "Artista": "Don't Sleep",
+    "Editora": "Don't Sleep",
+    "Palavras Chave": [
+        "Punk",
+        "hardcore",
+        "hardcore punk",
+        "old school hardcore",
+        "punk hardcore",
+        "Harrisburg"
+    ],
+    "Preço": "3 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Bring The Light",
+            "URL": "https://dontsleepband.bandcamp.com/track/bring-the-light"
+        },
+        {
+            "Número": 2,
+            "Título": "Lazarus",
+            "URL": "https://dontsleepband.bandcamp.com/track/lazarus"
+        },
+        {
+            "Número": 3,
+            "Título": "Bloody But Unbroken",
+            "URL": "https://dontsleepband.bandcamp.com/track/bloody-but-unbroken"
+        }
+    ]
+}

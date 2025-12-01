@@ -1,0 +1,30 @@
+{
+    "Álbum": "the free school",
+    "URL": "https://thealbanyfreeschool.bandcamp.com/album/the-free-school",
+    "Artista": "The Albany free school",
+    "Editora": "The Albany free school",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Albany"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "time travel",
+            "URL": "https://thealbanyfreeschool.bandcamp.com/track/time-travel"
+        },
+        {
+            "Número": 2,
+            "Título": "the beat",
+            "URL": "https://thealbanyfreeschool.bandcamp.com/track/the-beat"
+        },
+        {
+            "Número": 3,
+            "Título": "shadows",
+            "URL": "https://thealbanyfreeschool.bandcamp.com/track/shadows"
+        }
+    ]
+}

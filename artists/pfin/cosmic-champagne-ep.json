@@ -1,0 +1,40 @@
+{
+    "Álbum": "Cosmic Champagne EP",
+    "URL": "https://pfin.bandcamp.com/album/cosmic-champagne-ep",
+    "Artista": "Patrick Finley and his Robot Army",
+    "Editora": "Patrick Finley and his Robot Army",
+    "Palavras Chave": [
+        "Hartford",
+        "Lane",
+        "Portland",
+        "Seattle",
+        "Soundtrack",
+        "Spokane",
+        "Vonnegut",
+        "all",
+        "film",
+        "folk",
+        "jazz",
+        "rock",
+        "Portland"
+    ],
+    "Preço": "3 USD",
+    "Direitos Autorais": "Attribution Non Commercial Share Alike",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "A Sound of Thunder",
+            "URL": "https://pfin.bandcamp.com/track/a-sound-of-thunder"
+        },
+        {
+            "Número": 2,
+            "Título": "March of the Lousy Trolls",
+            "URL": "https://pfin.bandcamp.com/track/march-of-the-lousy-trolls"
+        },
+        {
+            "Número": 3,
+            "Título": "Martha Lake",
+            "URL": "https://pfin.bandcamp.com/track/martha-lake"
+        }
+    ]
+}

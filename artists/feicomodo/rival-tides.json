@@ -1,0 +1,39 @@
+{
+    "Álbum": "Rival Tides",
+    "URL": "https://feicomodo.bandcamp.com/album/rival-tides",
+    "Artista": "Fei Comodo",
+    "Editora": "Fei Comodo",
+    "Palavras Chave": [
+        "All",
+        "Break",
+        "Faces",
+        "Have",
+        "Ice",
+        "Lead",
+        "Life",
+        "Rock",
+        "The",
+        "They",
+        "Two",
+        "London"
+    ],
+    "Preço": "2.37 GBP",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Rival Tides",
+            "URL": "https://feicomodo.bandcamp.com/track/rival-tides-2"
+        },
+        {
+            "Número": 2,
+            "Título": "The Runner",
+            "URL": "https://feicomodo.bandcamp.com/track/the-runner"
+        },
+        {
+            "Número": 3,
+            "Título": "Rival Tides (acoustic)",
+            "URL": "https://feicomodo.bandcamp.com/track/rival-tides-acoustic"
+        }
+    ]
+}

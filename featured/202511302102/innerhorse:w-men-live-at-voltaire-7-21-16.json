@@ -1,0 +1,35 @@
+{
+    "Álbum": "(W)ŌMEN Live at Voltaire - 7/21/16",
+    "URL": "https://innerhorse.bandcamp.com/album/w-men-live-at-voltaire-7-21-16",
+    "Artista": "INNERHORSE",
+    "Editora": "INNERHORSE",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Kansas City"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "one",
+            "URL": "https://innerhorse.bandcamp.com/track/one"
+        },
+        {
+            "Número": 2,
+            "Título": "two",
+            "URL": "https://innerhorse.bandcamp.com/track/two"
+        },
+        {
+            "Número": 3,
+            "Título": "three",
+            "URL": "https://innerhorse.bandcamp.com/track/three"
+        },
+        {
+            "Número": 4,
+            "Título": "four",
+            "URL": "https://innerhorse.bandcamp.com/track/four"
+        }
+    ]
+}

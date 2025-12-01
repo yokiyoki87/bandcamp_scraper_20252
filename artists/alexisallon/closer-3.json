@@ -1,0 +1,39 @@
+{
+    "Álbum": "Closer",
+    "URL": "https://alexisallon.bandcamp.com/album/closer-3",
+    "Artista": "Alexis Allon",
+    "Editora": "Alexis Allon",
+    "Palavras Chave": [
+        "Hip Hop",
+        "Hip-Hop/Rap",
+        "Neo-Soul",
+        "Pop",
+        "R&B",
+        "rap",
+        "Detroit"
+    ],
+    "Preço": "8 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Starr",
+            "URL": "https://alexisallon.bandcamp.com/track/starr"
+        },
+        {
+            "Número": 2,
+            "Título": "Keep Em",
+            "URL": "https://alexisallon.bandcamp.com/track/keep-em"
+        },
+        {
+            "Número": 3,
+            "Título": "Devotion",
+            "URL": "https://alexisallon.bandcamp.com/track/devotion"
+        },
+        {
+            "Número": 4,
+            "Título": "Closer",
+            "URL": "https://alexisallon.bandcamp.com/track/closer"
+        }
+    ]
+}

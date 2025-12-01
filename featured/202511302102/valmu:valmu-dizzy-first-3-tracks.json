@@ -1,0 +1,38 @@
+{
+    "Álbum": "Valmu - Dizzy (First 3 Tracks)",
+    "URL": "https://valmu.bandcamp.com/album/valmu-dizzy-first-3-tracks",
+    "Artista": "Valmu",
+    "Editora": "Valmu",
+    "Palavras Chave": [
+        "All",
+        "Dizzy",
+        "Music",
+        "Music of VG",
+        "Valmu",
+        "Value Games",
+        "World",
+        "cool",
+        "Netherlands"
+    ],
+    "Preço": "1.65 EUR",
+    "Descrição": "Cool music!\r\nThe album is not ready yet!\r\nBut the 3 first tracks are for sale!",
+    "Créditos": "Valmu",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Valmu - Beatbang",
+            "URL": "https://valmu.bandcamp.com/track/valmu-beatbang"
+        },
+        {
+            "Número": 2,
+            "Título": "Valmu - Moon",
+            "URL": "https://valmu.bandcamp.com/track/valmu-moon"
+        },
+        {
+            "Número": 3,
+            "Título": "Valmu - Dizzy",
+            "URL": "https://valmu.bandcamp.com/track/valmu-dizzy"
+        }
+    ]
+}

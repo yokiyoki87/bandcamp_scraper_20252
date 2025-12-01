@@ -1,0 +1,55 @@
+{
+    "Álbum": "BILLY - WADE - JOHN",
+    "URL": "https://innerhorse.bandcamp.com/album/billy-wade-john",
+    "Artista": "INNERHORSE",
+    "Editora": "INNERHORSE",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Kansas City"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "trolls",
+            "URL": "https://innerhorse.bandcamp.com/track/trolls"
+        },
+        {
+            "Número": 2,
+            "Título": "stilts",
+            "URL": "https://innerhorse.bandcamp.com/track/stilts"
+        },
+        {
+            "Número": 3,
+            "Título": "deaf",
+            "URL": "https://innerhorse.bandcamp.com/track/deaf"
+        },
+        {
+            "Número": 4,
+            "Título": "satellite",
+            "URL": "https://innerhorse.bandcamp.com/track/satellite"
+        },
+        {
+            "Número": 5,
+            "Título": "stolnted",
+            "URL": "https://innerhorse.bandcamp.com/track/stolnted"
+        },
+        {
+            "Número": 6,
+            "Título": "uraf",
+            "URL": "https://innerhorse.bandcamp.com/track/uraf"
+        },
+        {
+            "Número": 7,
+            "Título": "zuuvve",
+            "URL": "https://innerhorse.bandcamp.com/track/zuuvve"
+        },
+        {
+            "Número": 8,
+            "Título": "trak",
+            "URL": "https://innerhorse.bandcamp.com/track/trak"
+        }
+    ]
+}

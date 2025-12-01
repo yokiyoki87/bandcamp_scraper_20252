@@ -1,0 +1,45 @@
+{
+    "Álbum": "GARRICK",
+    "URL": "https://garrick.bandcamp.com/album/garrick",
+    "Artista": "Garrick",
+    "Editora": "Garrick",
+    "Palavras Chave": [
+        "Soundtrack",
+        "all",
+        "Mexico"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "1",
+            "URL": "https://garrick.bandcamp.com/track/1"
+        },
+        {
+            "Número": 2,
+            "Título": "2",
+            "URL": "https://garrick.bandcamp.com/track/2"
+        },
+        {
+            "Número": 3,
+            "Título": "3",
+            "URL": "https://garrick.bandcamp.com/track/3-3"
+        },
+        {
+            "Número": 4,
+            "Título": "4",
+            "URL": "https://garrick.bandcamp.com/track/4-2"
+        },
+        {
+            "Número": 5,
+            "Título": "5",
+            "URL": "https://garrick.bandcamp.com/track/5-2"
+        },
+        {
+            "Número": 6,
+            "Título": "6",
+            "URL": "https://garrick.bandcamp.com/track/6-2"
+        }
+    ]
+}

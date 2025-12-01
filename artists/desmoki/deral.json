@@ -1,0 +1,39 @@
+{
+    "Álbum": "DERAL",
+    "URL": "https://desmoki.bandcamp.com/album/deral",
+    "Artista": "desmoki",
+    "Editora": "desmoki",
+    "Palavras Chave": [
+        "Electronic",
+        "all",
+        "indie",
+        "instrumental",
+        "video game",
+        "Gastonia"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "My latest finished works from 2023, each representing a specific idea. They're the result of me messing around and learning the ropes in LMMS, and I think I did a pretty good job. See for yourself!",
+    "Direitos Autorais": "Attribution Non Commercial",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Theme of Introspection - Lost In Waves",
+            "URL": "https://desmoki.bandcamp.com/track/theme-of-introspection-lost-in-waves"
+        },
+        {
+            "Número": 2,
+            "Título": "Theme of Solution - Puzzle Time",
+            "URL": "https://desmoki.bandcamp.com/track/theme-of-solution-puzzle-time"
+        },
+        {
+            "Número": 3,
+            "Título": "Theme of Contention - Semicolon",
+            "URL": "https://desmoki.bandcamp.com/track/theme-of-contention-semicolon"
+        },
+        {
+            "Número": 4,
+            "Título": "Theme of Intension - Get Wild, Get Serious",
+            "URL": "https://desmoki.bandcamp.com/track/theme-of-intension-get-wild-get-serious"
+        }
+    ]
+}

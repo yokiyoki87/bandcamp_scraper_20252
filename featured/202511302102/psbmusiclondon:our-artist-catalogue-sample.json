@@ -1,0 +1,85 @@
+{
+    "Álbum": "Our Artist Catalogue Sample",
+    "URL": "https://psbmusiclondon.bandcamp.com/album/our-artist-catalogue-sample",
+    "Artista": "PSB Music",
+    "Editora": "PSB Music",
+    "Palavras Chave": [
+        "Soundtrack",
+        "all",
+        "London"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Song For Robert",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/song-for-robert"
+        },
+        {
+            "Número": 2,
+            "Título": "Future Come On",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/future-come-on"
+        },
+        {
+            "Número": 3,
+            "Título": "Ma Rainey Days",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/ma-rainey-days"
+        },
+        {
+            "Número": 4,
+            "Título": "Moth Touch",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/moth-touch"
+        },
+        {
+            "Número": 5,
+            "Título": "A Trouble To Yourself",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/a-trouble-to-yourself"
+        },
+        {
+            "Número": 6,
+            "Título": "Waxy",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/waxy"
+        },
+        {
+            "Número": 7,
+            "Título": "I Wanna Stay Away",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/i-wanna-stay-away"
+        },
+        {
+            "Número": 8,
+            "Título": "For All The Perfect People",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/for-all-the-perfect-people"
+        },
+        {
+            "Número": 9,
+            "Título": "Waste Of Time",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/waste-of-time"
+        },
+        {
+            "Número": 10,
+            "Título": "God Of The Grain",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/god-of-the-grain"
+        },
+        {
+            "Número": 11,
+            "Título": "Born To Rock 'n' Roll",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/born-to-rock-n-roll"
+        },
+        {
+            "Número": 12,
+            "Título": "Misery",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/misery"
+        },
+        {
+            "Número": 13,
+            "Título": "Vile Guy",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/vile-guy"
+        },
+        {
+            "Número": 14,
+            "Título": "Gimme Love",
+            "URL": "https://psbmusiclondon.bandcamp.com/track/gimme-love"
+        }
+    ]
+}

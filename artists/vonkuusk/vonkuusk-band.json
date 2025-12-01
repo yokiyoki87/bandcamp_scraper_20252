@@ -1,0 +1,24 @@
+{
+    "Álbum": "vonKuusk (band)",
+    "URL": "https://vonkuusk.bandcamp.com/album/vonkuusk-band",
+    "Artista": "vonKuusk",
+    "Editora": "vonKuusk",
+    "Palavras Chave": [
+        "Experimental",
+        "Estonia"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Tipptund /// Rush Hour  (Studio Live)",
+            "URL": "https://vonkuusk.bandcamp.com/track/tipptund-rush-hour-studio-live"
+        },
+        {
+            "Número": 2,
+            "Título": "Väike Kuningas /// Little King (Studio Live)",
+            "URL": "https://vonkuusk.bandcamp.com/track/v-ike-kuningas-little-king-studio-live"
+        }
+    ]
+}

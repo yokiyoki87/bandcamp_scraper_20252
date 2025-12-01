@@ -1,0 +1,36 @@
+{
+    "Álbum": "visit",
+    "URL": "https://fevergrass.bandcamp.com/album/visit",
+    "Artista": "Kevin Philip Williams",
+    "Editora": "FEVER GRASS",
+    "Palavras Chave": [
+        "ALL",
+        "Rocky Mountains",
+        "World",
+        "bedroom",
+        "folk",
+        "lofi",
+        "Denver"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "For Jessica Hannah Jones",
+    "Créditos": "Bass guitars and vocals by Kevin Philip Williams\r\nMixing by Craig Dutra\r\nFG010",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Traveling Song",
+            "URL": "https://fevergrass.bandcamp.com/track/traveling-song"
+        },
+        {
+            "Número": 2,
+            "Título": "Perfect As Could Be",
+            "URL": "https://fevergrass.bandcamp.com/track/perfect-as-could-be"
+        },
+        {
+            "Número": 3,
+            "Título": "This Floating World",
+            "URL": "https://fevergrass.bandcamp.com/track/this-floating-world"
+        }
+    ]
+}

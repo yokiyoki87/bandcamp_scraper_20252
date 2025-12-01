@@ -1,0 +1,40 @@
+{
+    "Álbum": "Holloway Dubs Vol.1",
+    "URL": "https://holl0way.bandcamp.com/album/holloway-dubs-vol-1",
+    "Artista": "Holloway",
+    "Editora": "Holloway",
+    "Palavras Chave": [
+        "2-step",
+        "Electronic",
+        "Holloway",
+        "UK Garage",
+        "UKG",
+        "bass",
+        "dubstep",
+        "London"
+    ],
+    "Preço": "5 GBP",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Plastician - Shallow Grave (Holloway Edit)",
+            "URL": "https://holl0way.bandcamp.com/track/plastician-shallow-grave-holloway-edit"
+        },
+        {
+            "Número": 2,
+            "Título": "Wen - Play Your Corner feat. Riko Dan (Holloway Edit)",
+            "URL": "https://holl0way.bandcamp.com/track/wen-play-your-corner-feat-riko-dan-holloway-edit"
+        },
+        {
+            "Número": 3,
+            "Título": "Benga - Starwars (Holloway VIP)",
+            "URL": "https://holl0way.bandcamp.com/track/benga-starwars-holloway-vip"
+        },
+        {
+            "Número": 4,
+            "Título": "Holloway - Acne (VIP)",
+            "URL": "https://holl0way.bandcamp.com/track/holloway-acne-vip"
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "Álbum": "L'impro De la Semaine",
+    "URL": "https://projetlds.bandcamp.com/album/limpro-de-la-semaine",
+    "Artista": "Projet LDS",
+    "Editora": "Projet LDS",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "electronic",
+        "funk",
+        "Oullins"
+    ],
+    "Preço": "1 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "The lady",
+            "URL": "https://projetlds.bandcamp.com/track/the-lady-2"
+        },
+        {
+            "Número": 2,
+            "Título": "Sphere",
+            "URL": "https://projetlds.bandcamp.com/track/sphere"
+        },
+        {
+            "Número": 3,
+            "Título": "L'impro_De_la_Semaine_jungle_prophétie",
+            "URL": "https://projetlds.bandcamp.com/track/limpro-de-la-semaine-jungle-proph-tie"
+        },
+        {
+            "Número": 4,
+            "Título": "Technotronic",
+            "URL": "https://projetlds.bandcamp.com/track/technotronic"
+        },
+        {
+            "Número": 5,
+            "Título": "Incursion (duo XY)",
+            "URL": "https://projetlds.bandcamp.com/track/incursion-duo-xy"
+        }
+    ]
+}

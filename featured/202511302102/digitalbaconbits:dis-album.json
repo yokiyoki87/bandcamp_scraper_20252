@@ -1,0 +1,56 @@
+{
+    "Álbum": "Dis Album",
+    "URL": "https://digitalbaconbits.bandcamp.com/album/dis-album",
+    "Artista": "O.B.",
+    "Editora": "Digital BaconBits",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Pennsylvania"
+    ],
+    "Preço": "7 USD",
+    "Descrição": "i did the music and the art for this...",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Demo",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/demo"
+        },
+        {
+            "Número": 2,
+            "Título": "Burning",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/burning"
+        },
+        {
+            "Número": 3,
+            "Título": "Cyber Space",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/cyber-space"
+        },
+        {
+            "Número": 4,
+            "Título": "ChillWave",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/chillwave"
+        },
+        {
+            "Número": 5,
+            "Título": "Space",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/space"
+        },
+        {
+            "Número": 6,
+            "Título": "City Scape",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/city-scape"
+        },
+        {
+            "Número": 7,
+            "Título": "Tone",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/tone"
+        },
+        {
+            "Número": 8,
+            "Título": "Cave",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/cave"
+        }
+    ]
+}

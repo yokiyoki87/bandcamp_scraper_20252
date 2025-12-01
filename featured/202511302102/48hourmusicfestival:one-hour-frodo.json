@@ -1,0 +1,35 @@
+{
+    "Álbum": "One Hour Frodo",
+    "URL": "https://48hourmusicfestival.bandcamp.com/album/one-hour-frodo",
+    "Artista": "48 Hour Music Festival",
+    "Editora": "48 Hour Music Festival",
+    "Palavras Chave": [
+        "All",
+        "Portland"
+    ],
+    "Preço": "Grátis",
+    "Créditos": "Recorded and engineered by Todd Hutchisen, Acadia Recordings. Mastered by Pat Keane, Acadia Recordings. All songs by One Hour Frodo. Logan Abbey: guitars, bass, vocals. Serge Vladimiroff: vocals, guitar, bass. Zachary Hansen: drums, bass, vocals. Album art designed by Daniela Pereiro & Maria Paz Garaloces: \"Bacana Estudio\", Buenos Aires, Argentina.",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "No Sleep",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/no-sleep"
+        },
+        {
+            "Número": 2,
+            "Título": "Tre(m)ble",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/tre-m-ble"
+        },
+        {
+            "Número": 3,
+            "Título": "Fear",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/fear"
+        },
+        {
+            "Número": 4,
+            "Título": "Stare",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/stare"
+        }
+    ]
+}

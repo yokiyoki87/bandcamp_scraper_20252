@@ -1,0 +1,66 @@
+{
+    "Álbum": "Demo",
+    "URL": "https://donovandrums.bandcamp.com/album/demo",
+    "Artista": "Carbon Four",
+    "Editora": "Donovan Pfeifer",
+    "Palavras Chave": [
+        "All",
+        "Funk",
+        "Groove",
+        "Jazz",
+        "Rock",
+        "alterna-prog",
+        "Seattle"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "Recorded and mixed at DiPietro Sound, Federal Way WA. Remastered (kinda) by Donovan Pfeifer",
+    "Créditos": "Ian Dossett - Vocals\r\nDennis Bland - Guitar and Vocals\r\nScott Comins - Bass\r\nDonovan Pfeifer - Drums",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Shift Into Neutral",
+            "URL": "https://donovandrums.bandcamp.com/track/shift-into-neutral"
+        },
+        {
+            "Número": 2,
+            "Título": "Anticipate the MuMu",
+            "URL": "https://donovandrums.bandcamp.com/track/anticipate-the-mumu"
+        },
+        {
+            "Número": 3,
+            "Título": "Exploder",
+            "URL": "https://donovandrums.bandcamp.com/track/exploder"
+        },
+        {
+            "Número": 4,
+            "Título": "You're Gone",
+            "URL": "https://donovandrums.bandcamp.com/track/youre-gone"
+        },
+        {
+            "Número": 5,
+            "Título": "Slippin' Thru the Cracks",
+            "URL": "https://donovandrums.bandcamp.com/track/slippin-thru-the-cracks"
+        },
+        {
+            "Número": 6,
+            "Título": "Blump's Music Scented Audio Product",
+            "URL": "https://donovandrums.bandcamp.com/track/blumps-music-scented-audio-product"
+        },
+        {
+            "Número": 7,
+            "Título": "The Pterodactyl Connection",
+            "URL": "https://donovandrums.bandcamp.com/track/the-pterodactyl-connection"
+        },
+        {
+            "Número": 8,
+            "Título": "Fati",
+            "URL": "https://donovandrums.bandcamp.com/track/fati"
+        },
+        {
+            "Número": 9,
+            "Título": "Pollo Y Puerco",
+            "URL": "https://donovandrums.bandcamp.com/track/pollo-y-puerco"
+        }
+    ]
+}

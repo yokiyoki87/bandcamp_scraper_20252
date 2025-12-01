@@ -1,0 +1,56 @@
+{
+    "Álbum": "Toki",
+    "URL": "https://digitalbaconbits.bandcamp.com/album/toki",
+    "Artista": "O.B.",
+    "Editora": "Digital BaconBits",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Pennsylvania"
+    ],
+    "Preço": "7 USD",
+    "Créditos": "Rufflesthesalty did the art.",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Mariage",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/mariage"
+        },
+        {
+            "Número": 2,
+            "Título": "Ghoast",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/ghoast"
+        },
+        {
+            "Número": 3,
+            "Título": "Organ",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/organ"
+        },
+        {
+            "Número": 4,
+            "Título": "Ovarun",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/ovarun"
+        },
+        {
+            "Número": 5,
+            "Título": "spigpil",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/spigpil"
+        },
+        {
+            "Número": 6,
+            "Título": "Ovarun 1",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/ovarun-1"
+        },
+        {
+            "Número": 7,
+            "Título": "Rad",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/rad"
+        },
+        {
+            "Número": 8,
+            "Título": "Shinu",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/shinu"
+        }
+    ]
+}

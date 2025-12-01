@@ -1,0 +1,27 @@
+{
+    "Álbum": "untitled.",
+    "URL": "https://losthorizonrecords.bandcamp.com/album/untitled",
+    "Artista": "The Death of All Morality",
+    "Editora": "[lost_horizon] records",
+    "Palavras Chave": [
+        "Alternative",
+        "acoustic",
+        "electronic",
+        "rock",
+        "Waukegan"
+    ],
+    "Preço": "5 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "The Variable",
+            "URL": "https://losthorizonrecords.bandcamp.com/track/the-variable"
+        },
+        {
+            "Número": 2,
+            "Título": "Bigotry (feat. Nickie Fleming)",
+            "URL": "https://losthorizonrecords.bandcamp.com/track/bigotry-feat-nickie-fleming"
+        }
+    ]
+}

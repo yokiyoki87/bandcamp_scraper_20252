@@ -1,0 +1,59 @@
+{
+    "Álbum": "Viikinsaari",
+    "URL": "https://jahzzar.bandcamp.com/album/viikinsaari",
+    "Artista": "Jahzzar",
+    "Editora": "Jahzzar",
+    "Palavras Chave": [
+        "All",
+        "Alternative",
+        "ambient",
+        "betterwithmusic",
+        "electro",
+        "folkrock",
+        "instrumental",
+        "new classic",
+        "piano",
+        "score",
+        "water",
+        "Gijón"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "Attribution Share Alike",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "First Contact",
+            "URL": "https://jahzzar.bandcamp.com/track/first-contact"
+        },
+        {
+            "Número": 2,
+            "Título": "Wet Socks",
+            "URL": "https://jahzzar.bandcamp.com/track/wet-socks"
+        },
+        {
+            "Número": 3,
+            "Título": "The Lake",
+            "URL": "https://jahzzar.bandcamp.com/track/the-lake"
+        },
+        {
+            "Número": 4,
+            "Título": "Flood",
+            "URL": "https://jahzzar.bandcamp.com/track/flood"
+        },
+        {
+            "Número": 5,
+            "Título": "Runaway",
+            "URL": "https://jahzzar.bandcamp.com/track/runaway"
+        },
+        {
+            "Número": 6,
+            "Título": "Downtown Serenade",
+            "URL": "https://jahzzar.bandcamp.com/track/downtown-serenade"
+        },
+        {
+            "Número": 7,
+            "Título": "Keep Calm",
+            "URL": "https://jahzzar.bandcamp.com/track/keep-calm"
+        }
+    ]
+}

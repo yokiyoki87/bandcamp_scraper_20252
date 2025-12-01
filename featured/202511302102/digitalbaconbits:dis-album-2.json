@@ -1,0 +1,55 @@
+{
+    "Álbum": "Dis Album 2",
+    "URL": "https://digitalbaconbits.bandcamp.com/album/dis-album-2",
+    "Artista": "O.B.",
+    "Editora": "Digital BaconBits",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Pennsylvania"
+    ],
+    "Preço": "7 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Prackle",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/prackle"
+        },
+        {
+            "Número": 2,
+            "Título": "Shop",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/shop"
+        },
+        {
+            "Número": 3,
+            "Título": "Burn",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/burn"
+        },
+        {
+            "Número": 4,
+            "Título": "Baro",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/baro"
+        },
+        {
+            "Número": 5,
+            "Título": "Meow",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/meow"
+        },
+        {
+            "Número": 6,
+            "Título": "summer waves",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/summer-waves"
+        },
+        {
+            "Número": 7,
+            "Título": "cs4",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/cs4"
+        },
+        {
+            "Número": 8,
+            "Título": "star v1",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/star-v1"
+        }
+    ]
+}

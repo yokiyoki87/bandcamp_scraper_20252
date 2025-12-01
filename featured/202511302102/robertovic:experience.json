@@ -1,0 +1,38 @@
+{
+    "Álbum": "Experience",
+    "URL": "https://robertovic.bandcamp.com/album/experience",
+    "Artista": "Robertovic",
+    "Editora": "Robertovic",
+    "Palavras Chave": [
+        "RelaxMusic",
+        "World",
+        "all",
+        "bass music",
+        "United States"
+    ],
+    "Preço": "1 USD",
+    "Descrição": "First Step",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Note (BONUS TRACK)",
+            "URL": "https://robertovic.bandcamp.com/track/note-bonus-track"
+        },
+        {
+            "Número": 2,
+            "Título": "Relax",
+            "URL": "https://robertovic.bandcamp.com/track/relax"
+        },
+        {
+            "Número": 3,
+            "Título": "Rooms",
+            "URL": "https://robertovic.bandcamp.com/track/rooms"
+        },
+        {
+            "Número": 4,
+            "Título": "Somethin about Life",
+            "URL": "https://robertovic.bandcamp.com/track/somethin-about-life"
+        }
+    ]
+}

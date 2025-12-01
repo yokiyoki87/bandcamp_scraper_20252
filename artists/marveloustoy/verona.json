@@ -1,0 +1,36 @@
+{
+    "Álbum": "Verona",
+    "URL": "https://marveloustoy.bandcamp.com/album/verona",
+    "Artista": "Marvelous Toy",
+    "Editora": "Marvelous Toy",
+    "Palavras Chave": [
+        "Indie",
+        "Rock",
+        "California"
+    ],
+    "Preço": "4 USD",
+    "Créditos": "Written, Mixed, and Produced by J, Hudock. (c) 2016 All rights reserved.",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Not Even the Rain",
+            "URL": "https://marveloustoy.bandcamp.com/track/not-even-the-rain"
+        },
+        {
+            "Número": 2,
+            "Título": "He Thinks You're Happy",
+            "URL": "https://marveloustoy.bandcamp.com/track/he-thinks-youre-happy"
+        },
+        {
+            "Número": 3,
+            "Título": "Everything is Wrong",
+            "URL": "https://marveloustoy.bandcamp.com/track/everything-is-wrong"
+        },
+        {
+            "Número": 4,
+            "Título": "Verona",
+            "URL": "https://marveloustoy.bandcamp.com/track/verona"
+        }
+    ]
+}

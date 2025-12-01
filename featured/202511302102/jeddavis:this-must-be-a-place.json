@@ -1,0 +1,69 @@
+{
+    "Álbum": "This Must Be A Place",
+    "URL": "https://jeddavis.eschatone.com/album/this-must-be-a-place",
+    "Artista": "Jed Davis",
+    "Editora": "Jed Davis",
+    "Palavras Chave": [
+        "Alternative",
+        "all",
+        "electronic",
+        "folk",
+        "rock",
+        "Saratoga Springs"
+    ],
+    "Preço": "7 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Gravadora": "Eschatone Records",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "So So Close",
+            "URL": "https://jeddavis.eschatone.com/track/so-so-close-2"
+        },
+        {
+            "Número": 2,
+            "Título": "First Flight",
+            "URL": "https://jeddavis.eschatone.com/track/first-flight-2"
+        },
+        {
+            "Número": 3,
+            "Título": "I Miss Her Too",
+            "URL": "https://jeddavis.eschatone.com/track/i-miss-her-too-2"
+        },
+        {
+            "Número": 4,
+            "Título": "Northside",
+            "URL": "https://jeddavis.eschatone.com/track/northside-3"
+        },
+        {
+            "Número": 5,
+            "Título": "City Of My Dreams",
+            "URL": "https://jeddavis.eschatone.com/track/city-of-my-dreams-3"
+        },
+        {
+            "Número": 6,
+            "Título": "Line In The Dirt",
+            "URL": "https://jeddavis.eschatone.com/track/line-in-the-dirt-3"
+        },
+        {
+            "Número": 7,
+            "Título": "CROATOAN",
+            "URL": "https://jeddavis.eschatone.com/track/croatoan-2"
+        },
+        {
+            "Número": 8,
+            "Título": "Postman",
+            "URL": "https://jeddavis.eschatone.com/track/postman-2"
+        },
+        {
+            "Número": 9,
+            "Título": "Congratulations",
+            "URL": "https://jeddavis.eschatone.com/track/congratulations-3"
+        },
+        {
+            "Número": 10,
+            "Título": "Yuppie Exodus From Dumbo",
+            "URL": "https://jeddavis.eschatone.com/track/yuppie-exodus-from-dumbo-2"
+        }
+    ]
+}

@@ -1,0 +1,49 @@
+{
+    "Álbum": "Dustup at the County Fair",
+    "URL": "https://pfin.bandcamp.com/album/dustup-at-the-county-fair",
+    "Artista": "Patrick Finley and his Robot Army",
+    "Editora": "Patrick Finley and his Robot Army",
+    "Palavras Chave": [
+        "Soundtrack",
+        "all",
+        "film",
+        "folk",
+        "jazz",
+        "rock",
+        "Portland"
+    ],
+    "Preço": "7 USD",
+    "Direitos Autorais": "Attribution Non Commercial Share Alike",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Dustup at the County Fair",
+            "URL": "https://pfin.bandcamp.com/track/dustup-at-the-county-fair"
+        },
+        {
+            "Número": 2,
+            "Título": "Trident",
+            "URL": "https://pfin.bandcamp.com/track/trident"
+        },
+        {
+            "Número": 3,
+            "Título": "Pvmt",
+            "URL": "https://pfin.bandcamp.com/track/pvmt"
+        },
+        {
+            "Número": 4,
+            "Título": "Senet",
+            "URL": "https://pfin.bandcamp.com/track/senet"
+        },
+        {
+            "Número": 5,
+            "Título": "Sangria",
+            "URL": "https://pfin.bandcamp.com/track/sangria"
+        },
+        {
+            "Número": 6,
+            "Título": "Three Little Wolves",
+            "URL": "https://pfin.bandcamp.com/track/three-little-wolves"
+        }
+    ]
+}

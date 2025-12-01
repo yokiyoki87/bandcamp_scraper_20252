@@ -1,0 +1,53 @@
+{
+    "Álbum": "1,000 Dragons",
+    "URL": "https://this-is-music.bandcamp.com/album/1000-dragons",
+    "Artista": "This is Music",
+    "Editora": "This is Music",
+    "Palavras Chave": [
+        "All",
+        "Classical",
+        "Epic",
+        "Everything",
+        "Music",
+        "Soundtrack",
+        "ambient",
+        "piano solo",
+        "Maine"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "A collection of tracks from the fledgling symphonic duo, This Is Music. We aren't asking for anything but supportive feedback!",
+    "Créditos": "Thanks to WSLafleur for Exposure and the Album Art.\r\n\r\nYou can see more of his work @ http://westlylafleur.deviantart.com/",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "This is it",
+            "URL": "https://this-is-music.bandcamp.com/track/this-is-it"
+        },
+        {
+            "Número": 2,
+            "Título": "Something Deep and Meaningful",
+            "URL": "https://this-is-music.bandcamp.com/track/something-deep-and-meaningful"
+        },
+        {
+            "Número": 3,
+            "Título": "First Time",
+            "URL": "https://this-is-music.bandcamp.com/track/first-time"
+        },
+        {
+            "Número": 4,
+            "Título": "Ethan Brown - I Breathe",
+            "URL": "https://this-is-music.bandcamp.com/track/ethan-brown-i-breathe"
+        },
+        {
+            "Número": 5,
+            "Título": "AJ Martinez - Interlude",
+            "URL": "https://this-is-music.bandcamp.com/track/aj-martinez-interlude"
+        },
+        {
+            "Número": 6,
+            "Título": "Rainy Mood",
+            "URL": "https://this-is-music.bandcamp.com/track/rainy-mood"
+        }
+    ]
+}

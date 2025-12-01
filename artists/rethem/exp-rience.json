@@ -1,0 +1,40 @@
+{
+    "Álbum": "Expérience",
+    "URL": "https://rethem.bandcamp.com/album/exp-rience",
+    "Artista": "Rethem",
+    "Editora": "Rethem",
+    "Palavras Chave": [
+        "Alternative",
+        "all",
+        "France"
+    ],
+    "Preço": "1.50 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Futiles priorités",
+            "URL": "https://rethem.bandcamp.com/track/futiles-priorit-s"
+        },
+        {
+            "Número": 2,
+            "Título": "Esprit palpable",
+            "URL": "https://rethem.bandcamp.com/track/esprit-palpable"
+        },
+        {
+            "Número": 3,
+            "Título": "Parfum multicolore",
+            "URL": "https://rethem.bandcamp.com/track/parfum-multicolore"
+        },
+        {
+            "Número": 4,
+            "Título": "Locomotive volante",
+            "URL": "https://rethem.bandcamp.com/track/locomotive-volante"
+        },
+        {
+            "Número": 5,
+            "Título": "Douce cacophonie",
+            "URL": "https://rethem.bandcamp.com/track/douce-cacophonie"
+        }
+    ]
+}

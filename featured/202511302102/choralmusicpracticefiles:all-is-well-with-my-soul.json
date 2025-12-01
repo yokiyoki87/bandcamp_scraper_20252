@@ -1,0 +1,47 @@
+{
+    "Álbum": "All is well with my soul",
+    "URL": "https://choralmusicpracticefiles.bandcamp.com/album/all-is-well-with-my-soul",
+    "Artista": "Choral Music Practice Files",
+    "Editora": "Choral Music Practice Files",
+    "Palavras Chave": [
+        "Classical",
+        "Karaoke",
+        "SATB",
+        "all",
+        "choir",
+        "choral",
+        "practice",
+        "soul",
+        "well",
+        "United Kingdom"
+    ],
+    "Preço": "4.20 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "All",
+            "URL": "https://choralmusicpracticefiles.bandcamp.com/track/all-11"
+        },
+        {
+            "Número": 2,
+            "Título": "Soprano",
+            "URL": "https://choralmusicpracticefiles.bandcamp.com/track/soprano-7"
+        },
+        {
+            "Número": 3,
+            "Título": "Alto",
+            "URL": "https://choralmusicpracticefiles.bandcamp.com/track/alto-6"
+        },
+        {
+            "Número": 4,
+            "Título": "Tenor",
+            "URL": "https://choralmusicpracticefiles.bandcamp.com/track/tenor-7"
+        },
+        {
+            "Número": 5,
+            "Título": "Bass",
+            "URL": "https://choralmusicpracticefiles.bandcamp.com/track/bass-6"
+        }
+    ]
+}

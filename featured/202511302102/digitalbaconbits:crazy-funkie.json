@@ -1,0 +1,55 @@
+{
+    "Álbum": "Crazy Funkie",
+    "URL": "https://digitalbaconbits.bandcamp.com/album/crazy-funkie",
+    "Artista": "O.B.",
+    "Editora": "Digital BaconBits",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Pennsylvania"
+    ],
+    "Preço": "7 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Wobble",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/wobble"
+        },
+        {
+            "Número": 2,
+            "Título": "Tires",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/tires"
+        },
+        {
+            "Número": 3,
+            "Título": "Sleep",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/sleep"
+        },
+        {
+            "Número": 4,
+            "Título": "Radical",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/radical"
+        },
+        {
+            "Número": 5,
+            "Título": "End 2",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/end-2"
+        },
+        {
+            "Número": 6,
+            "Título": "Rock",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/rock"
+        },
+        {
+            "Número": 7,
+            "Título": "Smol 1",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/smol-1"
+        },
+        {
+            "Número": 8,
+            "Título": "Somber",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/somber"
+        }
+    ]
+}

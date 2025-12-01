@@ -1,0 +1,42 @@
+{
+    "Álbum": "Grey - EP",
+    "URL": "https://losthorizonrecords.bandcamp.com/album/grey-ep",
+    "Artista": "The Death of All Morality",
+    "Editora": "[lost_horizon] records",
+    "Palavras Chave": [
+        "Alternative",
+        "acoustic",
+        "electronic",
+        "grey",
+        "lost horizon records",
+        "rock",
+        "the death of all morality",
+        "Waukegan"
+    ],
+    "Preço": "2.50 USD",
+    "Descrição": "Promo EP for Fugere Sine Vestigio",
+    "Créditos": "Recorded, produced, mixed, mastered, written, and performed by Chris Johnson",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Complete",
+            "URL": "https://losthorizonrecords.bandcamp.com/track/complete"
+        },
+        {
+            "Número": 2,
+            "Título": "Realizing It's Too Late (interlude)",
+            "URL": "https://losthorizonrecords.bandcamp.com/track/realizing-its-too-late-interlude"
+        },
+        {
+            "Número": 3,
+            "Título": "The Devil's Advocate",
+            "URL": "https://losthorizonrecords.bandcamp.com/track/the-devils-advocate"
+        },
+        {
+            "Número": 4,
+            "Título": "Come Home",
+            "URL": "https://losthorizonrecords.bandcamp.com/track/come-home"
+        }
+    ]
+}

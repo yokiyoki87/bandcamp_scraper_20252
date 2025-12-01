@@ -1,0 +1,41 @@
+{
+    "Álbum": "Tetufard",
+    "URL": "https://thatplacerecords.bandcamp.com/album/tetufard",
+    "Artista": "Juliano",
+    "Editora": "That Place records",
+    "Palavras Chave": [
+        "80s",
+        "90s",
+        "Berlin",
+        "Deep House",
+        "Electronic",
+        "House",
+        "NYC",
+        "acid",
+        "all",
+        "balearic",
+        "deep",
+        "techno",
+        "Berlin"
+    ],
+    "Preço": "4 EUR",
+    "Descrição": "Juliano strikes again with 3 House tracks made with the lightness of those who know that music speaks with the language of the heart.",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Melody of love",
+            "URL": "https://thatplacerecords.bandcamp.com/track/melody-of-love"
+        },
+        {
+            "Número": 2,
+            "Título": "Obsession",
+            "URL": "https://thatplacerecords.bandcamp.com/track/obsession"
+        },
+        {
+            "Número": 3,
+            "Título": "Seitan beach",
+            "URL": "https://thatplacerecords.bandcamp.com/track/seitan-beach"
+        }
+    ]
+}

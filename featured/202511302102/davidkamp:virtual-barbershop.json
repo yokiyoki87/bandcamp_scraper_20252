@@ -1,0 +1,54 @@
+{
+    "Álbum": "Virtual Barbershop",
+    "URL": "https://davidkamp.bandcamp.com/album/virtual-barbershop",
+    "Artista": "Studiokamp",
+    "Editora": "Studiokamp",
+    "Palavras Chave": [
+        "Soundtrack",
+        "acapella",
+        "accapella",
+        "all",
+        "cattlerap",
+        "hiphop rap",
+        "lofi",
+        "quartet",
+        "rap",
+        "song",
+        "southern rap",
+        "vocal harmonies",
+        "vocals",
+        "weird",
+        "weird folk",
+        "Berlin"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "A virtual Barbershop Quartet practicing some tunes.",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Look into your eyes",
+            "URL": "https://davidkamp.bandcamp.com/track/look-into-your-eyes"
+        },
+        {
+            "Número": 2,
+            "Título": "Sonnenschein",
+            "URL": "https://davidkamp.bandcamp.com/track/sonnenschein"
+        },
+        {
+            "Número": 3,
+            "Título": "Regrette rien",
+            "URL": "https://davidkamp.bandcamp.com/track/regrette-rien"
+        },
+        {
+            "Número": 4,
+            "Título": "Deep River",
+            "URL": "https://davidkamp.bandcamp.com/track/deep-river"
+        },
+        {
+            "Número": 5,
+            "Título": "Avantgarde",
+            "URL": "https://davidkamp.bandcamp.com/track/avantgarde"
+        }
+    ]
+}

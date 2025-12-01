@@ -1,0 +1,29 @@
+{
+    "Álbum": "2020.04.22 A",
+    "URL": "https://ronharrity.bandcamp.com/track/20200422-a",
+    "Artista": "Ron Harrity",
+    "Editora": "Ron Harrity",
+    "Palavras Chave": [
+        "Experimental",
+        "Make Noise",
+        "Mannequins",
+        "all",
+        "ambient",
+        "eurorack modular",
+        "modular",
+        "monome",
+        "verbos",
+        "Maine"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "Late night experiment/practice. Chords via Quantimator ASR > 2 DPO and 1 Harmonic Oscillator channels. Fast sequence is Awake script for Norns > Crow > Just Friends sound mode via I2C.",
+    "Direitos Autorais": "Attribution Non Commercial No Derivatives",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "2020.04.22 A",
+            "Duração": "07:54",
+            "URL": "https://ronharrity.bandcamp.com/track/20200422-a"
+        }
+    ]
+}

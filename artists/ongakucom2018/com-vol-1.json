@@ -1,0 +1,39 @@
+{
+    "Álbum": "音楽.com Vol.1",
+    "URL": "https://ongakucom2018.bandcamp.com/album/com-vol-1",
+    "Artista": "音楽.com",
+    "Editora": "音楽.com",
+    "Palavras Chave": [
+        "Electronic",
+        "all",
+        "dubstep",
+        "future-bass",
+        "house",
+        "trap",
+        "Japan"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "HMFT",
+            "URL": "https://ongakucom2018.bandcamp.com/track/hmft"
+        },
+        {
+            "Número": 2,
+            "Título": "bowwow",
+            "URL": "https://ongakucom2018.bandcamp.com/track/bowwow"
+        },
+        {
+            "Número": 3,
+            "Título": "Escape",
+            "URL": "https://ongakucom2018.bandcamp.com/track/escape"
+        },
+        {
+            "Número": 4,
+            "Título": "Bastet",
+            "URL": "https://ongakucom2018.bandcamp.com/track/bastet"
+        }
+    ]
+}

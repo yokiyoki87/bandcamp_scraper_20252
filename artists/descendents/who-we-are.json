@@ -1,0 +1,31 @@
+{
+    "Álbum": "Who We Are",
+    "URL": "https://descendents.bandcamp.com/album/who-we-are",
+    "Artista": "Descendents",
+    "Editora": "Descendents",
+    "Palavras Chave": [
+        "Punk",
+        "pop punk",
+        "Manhattan Beach"
+    ],
+    "Preço": "3 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Gravadora": "Epitaph",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Who We Are",
+            "URL": "https://descendents.bandcamp.com/track/who-we-are"
+        },
+        {
+            "Número": 2,
+            "Título": "Pavlov's Cat",
+            "URL": "https://descendents.bandcamp.com/track/pavlovs-cat"
+        },
+        {
+            "Número": 3,
+            "Título": "Opt In",
+            "URL": "https://descendents.bandcamp.com/track/opt-in"
+        }
+    ]
+}

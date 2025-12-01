@@ -1,0 +1,43 @@
+{
+    "Álbum": "That Cave",
+    "URL": "https://thatplacerecords.bandcamp.com/album/that-cave",
+    "Artista": "Visitors For Reworks (VFR)",
+    "Editora": "That Place records",
+    "Palavras Chave": [
+        "Deep House",
+        "Electronic",
+        "House",
+        "acid",
+        "all",
+        "ambient",
+        "deep",
+        "electro",
+        "minimal",
+        "techno",
+        "Berlin"
+    ],
+    "Preço": "5 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Space 1",
+            "URL": "https://thatplacerecords.bandcamp.com/track/space-1"
+        },
+        {
+            "Número": 2,
+            "Título": "Space 3 (Flight Of Stairs Version)",
+            "URL": "https://thatplacerecords.bandcamp.com/track/space-3-flight-of-stairs-version"
+        },
+        {
+            "Número": 3,
+            "Título": "Space 2",
+            "URL": "https://thatplacerecords.bandcamp.com/track/space-2"
+        },
+        {
+            "Número": 4,
+            "Título": "Space 3",
+            "URL": "https://thatplacerecords.bandcamp.com/track/space-3"
+        }
+    ]
+}

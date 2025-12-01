@@ -1,0 +1,70 @@
+{
+    "Álbum": "5",
+    "URL": "https://hoch.bandcamp.com/album/5",
+    "Artista": "Hoch.",
+    "Editora": "Hoch.",
+    "Palavras Chave": [
+        "Folk",
+        "Hoc",
+        "electro",
+        "folk rock",
+        "indie pop",
+        "psychedelic",
+        "France"
+    ],
+    "Preço": "5.50 EUR",
+    "Descrição": "Un album qui Switch d'un son à un autre, passant d'une chansons pûrement intrumentale à base de solos pink-floydiens à un style de chansons juste guitare acoustique et chant. Le tout dans une ambiance toujours très cosy.",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "01. Sail (Cover Awolnation)",
+            "URL": "https://hoch.bandcamp.com/track/01-sail-cover-awolnation"
+        },
+        {
+            "Número": 2,
+            "Título": "02. Montagne",
+            "URL": "https://hoch.bandcamp.com/track/02-montagne"
+        },
+        {
+            "Número": 3,
+            "Título": "03. Passe le temps",
+            "URL": "https://hoch.bandcamp.com/track/03-passe-le-temps"
+        },
+        {
+            "Número": 4,
+            "Título": "04. Arbre",
+            "URL": "https://hoch.bandcamp.com/track/04-arbre"
+        },
+        {
+            "Número": 5,
+            "Título": "05. Sans Réfléchir",
+            "URL": "https://hoch.bandcamp.com/track/05-sans-r-fl-chir"
+        },
+        {
+            "Número": 6,
+            "Título": "06. Un soucis",
+            "URL": "https://hoch.bandcamp.com/track/06-un-soucis"
+        },
+        {
+            "Número": 7,
+            "Título": "07. I have to Run",
+            "URL": "https://hoch.bandcamp.com/track/07-i-have-to-run"
+        },
+        {
+            "Número": 8,
+            "Título": "08. Smooth Dream",
+            "URL": "https://hoch.bandcamp.com/track/08-smooth-dream"
+        },
+        {
+            "Número": 9,
+            "Título": "09. Singing on the Moon",
+            "URL": "https://hoch.bandcamp.com/track/09-singing-on-the-moon"
+        },
+        {
+            "Número": 10,
+            "Título": "10. Haaaaa",
+            "URL": "https://hoch.bandcamp.com/track/10-haaaaa"
+        }
+    ]
+}

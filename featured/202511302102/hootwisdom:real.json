@@ -1,0 +1,27 @@
+{
+    "Álbum": "Real",
+    "URL": "https://hootwisdom.bandcamp.com/album/real",
+    "Artista": "Marcus Banks",
+    "Editora": "Hoot/Wisdom Recordings",
+    "Palavras Chave": [
+        "All",
+        "Experimental",
+        "hip-hop",
+        "rap",
+        "Boca Raton"
+    ],
+    "Preço": "5 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "This is Hip Hop",
+            "URL": "https://hootwisdom.bandcamp.com/track/this-is-hip-hop"
+        },
+        {
+            "Número": 2,
+            "Título": "Checking you out",
+            "URL": "https://hootwisdom.bandcamp.com/track/checking-you-out"
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "Álbum": "Lucky #7",
+    "URL": "https://dolman.bandcamp.com/album/lucky-7",
+    "Artista": "Hatch Records Berlin",
+    "Editora": "Hatch Records Berlin",
+    "Palavras Chave": [
+        "Alternative",
+        "all",
+        "Berlin"
+    ],
+    "Preço": "7 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Old Man Dolman",
+            "URL": "https://dolman.bandcamp.com/track/old-man-dolman"
+        },
+        {
+            "Número": 2,
+            "Título": "Trouble in Sin(Heartbreaker)",
+            "URL": "https://dolman.bandcamp.com/track/trouble-in-sin-heartbreaker"
+        },
+        {
+            "Número": 3,
+            "Título": "Easy Chair",
+            "URL": "https://dolman.bandcamp.com/track/easy-chair"
+        },
+        {
+            "Número": 4,
+            "Título": "Evergreen",
+            "URL": "https://dolman.bandcamp.com/track/evergreen"
+        },
+        {
+            "Número": 5,
+            "Título": "Frozen Tundra",
+            "URL": "https://dolman.bandcamp.com/track/frozen-tundra"
+        },
+        {
+            "Número": 6,
+            "Título": "Asylum",
+            "URL": "https://dolman.bandcamp.com/track/asylum"
+        },
+        {
+            "Número": 7,
+            "Título": "Rock and Roll Girl",
+            "URL": "https://dolman.bandcamp.com/track/rock-and-roll-girl"
+        }
+    ]
+}

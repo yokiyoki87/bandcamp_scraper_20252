@@ -1,0 +1,26 @@
+{
+    "Álbum": "Suffrage",
+    "URL": "https://descendents.bandcamp.com/album/suffrage",
+    "Artista": "Descendents",
+    "Editora": "Descendents",
+    "Palavras Chave": [
+        "Punk",
+        "pop punk",
+        "Manhattan Beach"
+    ],
+    "Preço": "2 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Gravadora": "Epitaph",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "On You",
+            "URL": "https://descendents.bandcamp.com/track/on-you"
+        },
+        {
+            "Número": 2,
+            "Título": "Hindsight 2020",
+            "URL": "https://descendents.bandcamp.com/track/hindsight-2020"
+        }
+    ]
+}

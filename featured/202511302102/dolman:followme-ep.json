@@ -1,0 +1,35 @@
+{
+    "Álbum": "#followme-ep",
+    "URL": "https://dolman.bandcamp.com/album/followme-ep",
+    "Artista": "Hatch Records Berlin",
+    "Editora": "Hatch Records Berlin",
+    "Palavras Chave": [
+        "Alternative",
+        "all",
+        "Berlin"
+    ],
+    "Preço": "4 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "The Man",
+            "URL": "https://dolman.bandcamp.com/track/the-man"
+        },
+        {
+            "Número": 2,
+            "Título": "Hate Turns To Care",
+            "URL": "https://dolman.bandcamp.com/track/hate-turns-to-care"
+        },
+        {
+            "Número": 3,
+            "Título": "Owe Me Nothing",
+            "URL": "https://dolman.bandcamp.com/track/owe-me-nothing"
+        },
+        {
+            "Número": 4,
+            "Título": "Weakness for a Good Song",
+            "URL": "https://dolman.bandcamp.com/track/weakness-for-a-good-song"
+        }
+    ]
+}

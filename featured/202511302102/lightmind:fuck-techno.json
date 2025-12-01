@@ -1,0 +1,29 @@
+{
+    "Álbum": "Fuck Techno",
+    "URL": "https://lightmind.bandcamp.com/album/fuck-techno",
+    "Artista": "Lightmind",
+    "Editora": "Lightmind",
+    "Palavras Chave": [
+        "Electronic",
+        "Techno.",
+        "all",
+        "kick",
+        "melodic",
+        "music",
+        "Switzerland"
+    ],
+    "Preço": "3 CHF",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Techno is shit",
+            "URL": "https://lightmind.bandcamp.com/track/techno-is-shit"
+        },
+        {
+            "Número": 2,
+            "Título": "Bird fly",
+            "URL": "https://lightmind.bandcamp.com/track/bird-fly"
+        }
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "Álbum": "magpie",
+    "URL": "https://dangillam.bandcamp.com/album/magpie",
+    "Artista": "Dan Gillam",
+    "Editora": "Dan Gillam",
+    "Palavras Chave": [
+        "Alternative",
+        "Electronic",
+        "all",
+        "chilled",
+        "free",
+        "happy",
+        "heavy",
+        "hiphop",
+        "lo-fi",
+        "lo.fi",
+        "lofi",
+        "prog",
+        "progressive",
+        "relaxing",
+        "unique",
+        "United Kingdom"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "An album filled with samples and weird noises. Going for a Lo-Fi vibe, but only receiving a strange electronic vibe. But it's all chill :)",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Interlude",
+            "URL": "https://dangillam.bandcamp.com/track/interlude"
+        },
+        {
+            "Número": 2,
+            "Título": "Flying Is Legal",
+            "URL": "https://dangillam.bandcamp.com/track/flying-is-legal"
+        },
+        {
+            "Número": 3,
+            "Título": "Nonsense",
+            "URL": "https://dangillam.bandcamp.com/track/nonsense"
+        },
+        {
+            "Número": 4,
+            "Título": "Casablanca, Morocco",
+            "URL": "https://dangillam.bandcamp.com/track/casablanca-morocco"
+        },
+        {
+            "Número": 5,
+            "Título": "Time Travel",
+            "URL": "https://dangillam.bandcamp.com/track/time-travel"
+        },
+        {
+            "Número": 6,
+            "Título": "Hummingbirds Fly Backwards",
+            "URL": "https://dangillam.bandcamp.com/track/hummingbirds-fly-backwards"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "Álbum": "Freeze EP",
+    "URL": "https://dspoker.bandcamp.com/album/freeze-ep",
+    "Artista": "DSPoker",
+    "Editora": "DSPoker",
+    "Palavras Chave": [
+        "All",
+        "Electronic",
+        "Genres",
+        "Panama"
+    ],
+    "Preço": "7 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Freeze",
+            "URL": "https://dspoker.bandcamp.com/track/freeze"
+        },
+        {
+            "Número": 2,
+            "Título": "KBoom",
+            "URL": "https://dspoker.bandcamp.com/track/kboom"
+        },
+        {
+            "Número": 3,
+            "Título": "Dont touch me",
+            "URL": "https://dspoker.bandcamp.com/track/dont-touch-me"
+        },
+        {
+            "Número": 4,
+            "Título": "Holyday Of Music (Vesion 2)",
+            "URL": "https://dspoker.bandcamp.com/track/holyday-of-music-vesion-2"
+        },
+        {
+            "Número": 5,
+            "Título": "Dark Shadows",
+            "URL": "https://dspoker.bandcamp.com/track/dark-shadows"
+        }
+    ]
+}

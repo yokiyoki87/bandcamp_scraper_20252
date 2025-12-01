@@ -1,0 +1,45 @@
+{
+    "Álbum": "38 years",
+    "URL": "https://innerhorse.bandcamp.com/album/38-years",
+    "Artista": "INNERHORSE",
+    "Editora": "INNERHORSE",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Kansas City"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "wun",
+            "URL": "https://innerhorse.bandcamp.com/track/wun"
+        },
+        {
+            "Número": 2,
+            "Título": "thu",
+            "URL": "https://innerhorse.bandcamp.com/track/thu"
+        },
+        {
+            "Número": 3,
+            "Título": "frlee",
+            "URL": "https://innerhorse.bandcamp.com/track/frlee"
+        },
+        {
+            "Número": 4,
+            "Título": "phore",
+            "URL": "https://innerhorse.bandcamp.com/track/phore"
+        },
+        {
+            "Número": 5,
+            "Título": "feyevf",
+            "URL": "https://innerhorse.bandcamp.com/track/feyevf"
+        },
+        {
+            "Número": 6,
+            "Título": "sicks",
+            "URL": "https://innerhorse.bandcamp.com/track/sicks"
+        }
+    ]
+}

@@ -1,0 +1,84 @@
+{
+    "Álbum": "The Cutting Room Floor",
+    "URL": "https://jeddavis.eschatone.com/album/the-cutting-room-floor",
+    "Artista": "Jed Davis",
+    "Editora": "Jed Davis",
+    "Palavras Chave": [
+        "Alternative",
+        "Brian Dewan",
+        "Dave Fridmann",
+        "Flaming Lips",
+        "Jed Davis",
+        "Mercury Rev",
+        "Sean Gould",
+        "Sevendys",
+        "Tony Doogan",
+        "Victor Moscoso",
+        "all",
+        "electronic",
+        "folk",
+        "rock",
+        "Saratoga Springs"
+    ],
+    "Preço": "8.99 USD",
+    "Créditos": "ESC005",
+    "Direitos Autorais": "All Rights Reserved",
+    "Gravadora": "Eschatone Records",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "The Cutting Room Floor",
+            "URL": "https://jeddavis.eschatone.com/track/the-cutting-room-floor"
+        },
+        {
+            "Número": 2,
+            "Título": "Before I Was Born",
+            "URL": "https://jeddavis.eschatone.com/track/before-i-was-born"
+        },
+        {
+            "Número": 3,
+            "Título": "Enough",
+            "URL": "https://jeddavis.eschatone.com/track/enough"
+        },
+        {
+            "Número": 4,
+            "Título": "Let Go",
+            "URL": "https://jeddavis.eschatone.com/track/let-go"
+        },
+        {
+            "Número": 5,
+            "Título": "Blood",
+            "URL": "https://jeddavis.eschatone.com/track/blood"
+        },
+        {
+            "Número": 6,
+            "Título": "Denny's 3am",
+            "URL": "https://jeddavis.eschatone.com/track/dennys-3am"
+        },
+        {
+            "Número": 7,
+            "Título": "Interesting Times",
+            "URL": "https://jeddavis.eschatone.com/track/interesting-times"
+        },
+        {
+            "Número": 8,
+            "Título": "Native Son",
+            "URL": "https://jeddavis.eschatone.com/track/native-son"
+        },
+        {
+            "Número": 9,
+            "Título": "I Have A Rose",
+            "URL": "https://jeddavis.eschatone.com/track/i-have-a-rose"
+        },
+        {
+            "Número": 10,
+            "Título": "Queens Is Where You Go When You're Dead",
+            "URL": "https://jeddavis.eschatone.com/track/queens-is-where-you-go-when-youre-dead"
+        },
+        {
+            "Número": 11,
+            "Título": "Denny's 3am (reprise)",
+            "URL": "https://jeddavis.eschatone.com/track/dennys-3am-reprise"
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "Álbum": "La Dynamique du Spectre EP",
+    "URL": "https://projetlds.bandcamp.com/album/la-dynamique-du-spectre-ep",
+    "Artista": "Projet LDS",
+    "Editora": "Projet LDS",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "electronic",
+        "funk",
+        "Oullins"
+    ],
+    "Preço": "1 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Le riff Ethiopien",
+            "URL": "https://projetlds.bandcamp.com/track/le-riff-ethiopien-2"
+        },
+        {
+            "Número": 2,
+            "Título": "La marche de l'empereur",
+            "URL": "https://projetlds.bandcamp.com/track/la-marche-de-lempereur"
+        },
+        {
+            "Número": 3,
+            "Título": "En espadrilles",
+            "URL": "https://projetlds.bandcamp.com/track/en-espadrilles"
+        },
+        {
+            "Número": 4,
+            "Título": "Moving in Vaise",
+            "URL": "https://projetlds.bandcamp.com/track/moving-in-vaise"
+        }
+    ]
+}

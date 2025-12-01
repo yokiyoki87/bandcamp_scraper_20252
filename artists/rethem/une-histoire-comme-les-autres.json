@@ -1,0 +1,50 @@
+{
+    "Álbum": "Une histoire comme les autres",
+    "URL": "https://rethem.bandcamp.com/album/une-histoire-comme-les-autres",
+    "Artista": "Rethem",
+    "Editora": "Rethem",
+    "Palavras Chave": [
+        "Alternative",
+        "all",
+        "France"
+    ],
+    "Preço": "1.50 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Fraîcheur sentimentale",
+            "URL": "https://rethem.bandcamp.com/track/fra-cheur-sentimentale"
+        },
+        {
+            "Número": 2,
+            "Título": "Le bleu de ses yeux fait danser mon cœur",
+            "URL": "https://rethem.bandcamp.com/track/le-bleu-de-ses-yeux-fait-danser-mon-c-ur"
+        },
+        {
+            "Número": 3,
+            "Título": "Un jour paisible",
+            "URL": "https://rethem.bandcamp.com/track/un-jour-paisible"
+        },
+        {
+            "Número": 4,
+            "Título": "Doutes",
+            "URL": "https://rethem.bandcamp.com/track/doutes"
+        },
+        {
+            "Número": 5,
+            "Título": "Désolé",
+            "URL": "https://rethem.bandcamp.com/track/d-sol"
+        },
+        {
+            "Número": 6,
+            "Título": "Tu me manques",
+            "URL": "https://rethem.bandcamp.com/track/tu-me-manques"
+        },
+        {
+            "Número": 7,
+            "Título": "POÈME ENRAGÉ",
+            "URL": "https://rethem.bandcamp.com/track/po-me-enrag"
+        }
+    ]
+}

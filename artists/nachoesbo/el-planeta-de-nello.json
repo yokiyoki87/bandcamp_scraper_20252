@@ -1,0 +1,32 @@
+{
+    "Álbum": "El planeta de Nello",
+    "URL": "https://nachoesbo.bandcamp.com/album/el-planeta-de-nello",
+    "Artista": "Collective",
+    "Editora": "Nacho Esbó",
+    "Palavras Chave": [
+        "All",
+        "Alternative",
+        "Rock  jazz tango composer songs",
+        "free improvisation",
+        "free jazz"
+    ],
+    "Preço": "7 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Cañón de montañas de huesos",
+            "URL": "https://nachoesbo.bandcamp.com/track/ca-n-de-monta-as-de-huesos"
+        },
+        {
+            "Número": 2,
+            "Título": "Veloxicriptorio",
+            "URL": "https://nachoesbo.bandcamp.com/track/veloxicriptorio"
+        },
+        {
+            "Número": 3,
+            "Título": "Sg54394754",
+            "URL": "https://nachoesbo.bandcamp.com/track/sg54394754"
+        }
+    ]
+}

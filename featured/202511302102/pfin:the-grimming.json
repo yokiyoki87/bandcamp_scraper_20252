@@ -1,0 +1,59 @@
+{
+    "Álbum": "The Grimming",
+    "URL": "https://pfin.bandcamp.com/album/the-grimming",
+    "Artista": "Patrick Finley and his Robot Army",
+    "Editora": "Patrick Finley and his Robot Army",
+    "Palavras Chave": [
+        "Soundtrack",
+        "all",
+        "film",
+        "folk",
+        "jazz",
+        "rock",
+        "Portland"
+    ],
+    "Preço": "7 USD",
+    "Direitos Autorais": "Attribution Non Commercial Share Alike",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Crantasia",
+            "URL": "https://pfin.bandcamp.com/track/crantasia"
+        },
+        {
+            "Número": 2,
+            "Título": "Soundfrack",
+            "URL": "https://pfin.bandcamp.com/track/soundfrack"
+        },
+        {
+            "Número": 3,
+            "Título": "Shanghai Tunnel Suite: Contemplation",
+            "URL": "https://pfin.bandcamp.com/track/shanghai-tunnel-suite-contemplation"
+        },
+        {
+            "Número": 4,
+            "Título": "Shanghai Tunnel Suite: Disillusion",
+            "URL": "https://pfin.bandcamp.com/track/shanghai-tunnel-suite-disillusion"
+        },
+        {
+            "Número": 5,
+            "Título": "Shanghai Tunnel Suite: Reflection",
+            "URL": "https://pfin.bandcamp.com/track/shanghai-tunnel-suite-reflection"
+        },
+        {
+            "Número": 6,
+            "Título": "Shanghai Tunnel Suite: Redemption",
+            "URL": "https://pfin.bandcamp.com/track/shanghai-tunnel-suite-redemption"
+        },
+        {
+            "Número": 7,
+            "Título": "Eighty Sihks",
+            "URL": "https://pfin.bandcamp.com/track/eighty-sihks"
+        },
+        {
+            "Número": 8,
+            "Título": "Sixmilebridge",
+            "URL": "https://pfin.bandcamp.com/track/sixmilebridge"
+        }
+    ]
+}

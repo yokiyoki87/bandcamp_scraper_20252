@@ -1,0 +1,59 @@
+{
+    "Álbum": "Grumptious",
+    "URL": "https://pfin.bandcamp.com/album/grumptious",
+    "Artista": "Patrick Finley and his Robot Army",
+    "Editora": "Patrick Finley and his Robot Army",
+    "Palavras Chave": [
+        "Soundtrack",
+        "all",
+        "film",
+        "folk",
+        "guitar",
+        "jazz",
+        "missoula",
+        "montana",
+        "rock",
+        "trombone",
+        "trumpet",
+        "Portland"
+    ],
+    "Preço": "5 USD",
+    "Direitos Autorais": "Attribution Non Commercial Share Alike",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Blues for Belew",
+            "URL": "https://pfin.bandcamp.com/track/blues-for-belew"
+        },
+        {
+            "Número": 2,
+            "Título": "Follow the Money",
+            "URL": "https://pfin.bandcamp.com/track/follow-the-money"
+        },
+        {
+            "Número": 3,
+            "Título": "Butterfly Fight",
+            "URL": "https://pfin.bandcamp.com/track/butterfly-fight"
+        },
+        {
+            "Número": 4,
+            "Título": "Glinium",
+            "URL": "https://pfin.bandcamp.com/track/glinium"
+        },
+        {
+            "Número": 5,
+            "Título": "Lisdoonvarna",
+            "URL": "https://pfin.bandcamp.com/track/lisdoonvarna"
+        },
+        {
+            "Número": 6,
+            "Título": "Mountain Time",
+            "URL": "https://pfin.bandcamp.com/track/mountain-time"
+        },
+        {
+            "Número": 7,
+            "Título": "Moorside",
+            "URL": "https://pfin.bandcamp.com/track/moorside"
+        }
+    ]
+}

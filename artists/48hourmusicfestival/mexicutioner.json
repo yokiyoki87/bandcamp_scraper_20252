@@ -1,0 +1,35 @@
+{
+    "Álbum": "Mexicutioner",
+    "URL": "https://48hourmusicfestival.bandcamp.com/album/mexicutioner",
+    "Artista": "48 Hour Music Festival",
+    "Editora": "48 Hour Music Festival",
+    "Palavras Chave": [
+        "All",
+        "Portland"
+    ],
+    "Preço": "Grátis",
+    "Créditos": "Mexicutioner is:\r\nJosh Loring\r\nAdam Cogswell\r\nBrian Stone\r\nKen Carlson\r\nTodd Hutchisen\r\n\r\nRecorded and Mastered at Acadia Recordings, Portland Me. by Marc Bartholemew. Design/layout by Zachary E. Howard",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "I",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/i"
+        },
+        {
+            "Número": 2,
+            "Título": "II",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/ii"
+        },
+        {
+            "Número": 3,
+            "Título": "III",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/iii"
+        },
+        {
+            "Número": 4,
+            "Título": "IV",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/iv"
+        }
+    ]
+}

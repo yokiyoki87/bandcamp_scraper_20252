@@ -1,0 +1,33 @@
+{
+    "Álbum": "Coldharbour EP",
+    "URL": "https://politerecords.bandcamp.com/album/coldharbour-ep",
+    "Artista": "Olly Watson",
+    "Editora": "polite records",
+    "Palavras Chave": [
+        "Bristol",
+        "Folk",
+        "all",
+        "homemade",
+        "United Kingdom"
+    ],
+    "Preço": "1.50 GBP",
+    "Descrição": "Three songs from Olly Watson recorded in Bristol from around 2015 (ish). We hope that you enjoy listening.",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Busy idiots",
+            "URL": "https://politerecords.bandcamp.com/track/busy-idiots"
+        },
+        {
+            "Número": 2,
+            "Título": "Finger food",
+            "URL": "https://politerecords.bandcamp.com/track/finger-food"
+        },
+        {
+            "Número": 3,
+            "Título": "Gravity waves",
+            "URL": "https://politerecords.bandcamp.com/track/gravity-waves"
+        }
+    ]
+}

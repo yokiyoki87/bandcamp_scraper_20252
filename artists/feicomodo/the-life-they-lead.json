@@ -1,0 +1,34 @@
+{
+    "Álbum": "The Life They Lead",
+    "URL": "https://feicomodo.bandcamp.com/album/the-life-they-lead",
+    "Artista": "Fei Comodo",
+    "Editora": "Fei Comodo",
+    "Palavras Chave": [
+        "Rock",
+        "London"
+    ],
+    "Preço": "3.16 GBP",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "No Way Out",
+            "URL": "https://feicomodo.bandcamp.com/track/no-way-out"
+        },
+        {
+            "Número": 2,
+            "Título": "Rival Tides",
+            "URL": "https://feicomodo.bandcamp.com/track/rival-tides"
+        },
+        {
+            "Número": 3,
+            "Título": "A Man Left Behind",
+            "URL": "https://feicomodo.bandcamp.com/track/a-man-left-behind"
+        },
+        {
+            "Número": 4,
+            "Título": "Bare Feet & Broken Glass",
+            "URL": "https://feicomodo.bandcamp.com/track/bare-feet-broken-glass"
+        }
+    ]
+}

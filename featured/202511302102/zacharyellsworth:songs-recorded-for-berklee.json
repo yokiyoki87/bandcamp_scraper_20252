@@ -1,0 +1,33 @@
+{
+    "Álbum": "Songs Recorded For Berklee",
+    "URL": "https://zacharyellsworth.bandcamp.com/album/songs-recorded-for-berklee",
+    "Artista": "zachary ellsworth",
+    "Editora": "zachary ellsworth",
+    "Palavras Chave": [
+        "Alternative",
+        "all",
+        "folk",
+        "indie rock",
+        "lo-fi",
+        "Newburyport"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Melancauliflower",
+            "URL": "https://zacharyellsworth.bandcamp.com/track/melancauliflower"
+        },
+        {
+            "Número": 2,
+            "Título": "Phil and the Andes Mountains",
+            "URL": "https://zacharyellsworth.bandcamp.com/track/phil-and-the-andes-mountains"
+        },
+        {
+            "Número": 3,
+            "Título": "it's great to fall down the stairs...(and hit the bottom)",
+            "URL": "https://zacharyellsworth.bandcamp.com/track/its-great-to-fall-down-the-stairs-and-hit-the-bottom-2"
+        }
+    ]
+}

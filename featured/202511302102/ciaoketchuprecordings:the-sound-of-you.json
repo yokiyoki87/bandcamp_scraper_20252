@@ -1,0 +1,25 @@
+{
+    "Álbum": "The Sound of You",
+    "URL": "https://ciaoketchuprecordings.bandcamp.com/album/the-sound-of-you",
+    "Artista": "Mono Taxi",
+    "Editora": "Ciao Ketchup Recordings",
+    "Palavras Chave": [
+        "ALL",
+        "Alternative",
+        "London"
+    ],
+    "Preço": "1.50 GBP",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "The Sound of You",
+            "URL": "https://ciaoketchuprecordings.bandcamp.com/track/the-sound-of-you-3"
+        },
+        {
+            "Número": 2,
+            "Título": "Operator Help",
+            "URL": "https://ciaoketchuprecordings.bandcamp.com/track/operator-help"
+        }
+    ]
+}

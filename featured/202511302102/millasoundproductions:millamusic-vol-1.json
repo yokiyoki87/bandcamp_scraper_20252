@@ -1,0 +1,45 @@
+{
+    "Álbum": "MillaMusic Vol 1.",
+    "URL": "https://millasoundproductions.bandcamp.com/album/millamusic-vol-1",
+    "Artista": "Stephen Miller",
+    "Editora": "Stephen Miller",
+    "Palavras Chave": [
+        "ALL",
+        "Pop",
+        "Austin"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "On the Line",
+            "URL": "https://millasoundproductions.bandcamp.com/track/on-the-line"
+        },
+        {
+            "Número": 2,
+            "Título": "Wrong or Right",
+            "URL": "https://millasoundproductions.bandcamp.com/track/wrong-or-right"
+        },
+        {
+            "Número": 3,
+            "Título": "Hey Now",
+            "URL": "https://millasoundproductions.bandcamp.com/track/hey-now"
+        },
+        {
+            "Número": 4,
+            "Título": "Gotta Know Your Name",
+            "URL": "https://millasoundproductions.bandcamp.com/track/gotta-know-your-name"
+        },
+        {
+            "Número": 5,
+            "Título": "Why Won't You",
+            "URL": "https://millasoundproductions.bandcamp.com/track/why-wont-you"
+        },
+        {
+            "Número": 6,
+            "Título": "Surrender",
+            "URL": "https://millasoundproductions.bandcamp.com/track/surrender"
+        }
+    ]
+}

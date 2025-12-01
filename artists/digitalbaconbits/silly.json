@@ -1,0 +1,56 @@
+{
+    "Álbum": "Silly",
+    "URL": "https://digitalbaconbits.bandcamp.com/album/silly",
+    "Artista": "O.B.",
+    "Editora": "Digital BaconBits",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Pennsylvania"
+    ],
+    "Preço": "7 USD",
+    "Descrição": "Pawel Czerwinski did the art",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Alpecion",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/alpecion"
+        },
+        {
+            "Número": 2,
+            "Título": "Caslia",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/caslia"
+        },
+        {
+            "Número": 3,
+            "Título": "Villa",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/villa"
+        },
+        {
+            "Número": 4,
+            "Título": "Focas",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/focas"
+        },
+        {
+            "Número": 5,
+            "Título": "Clare",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/clare"
+        },
+        {
+            "Número": 6,
+            "Título": "#4",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/4"
+        },
+        {
+            "Número": 7,
+            "Título": "#10",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/10"
+        },
+        {
+            "Número": 8,
+            "Título": "Wat",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/wat"
+        }
+    ]
+}

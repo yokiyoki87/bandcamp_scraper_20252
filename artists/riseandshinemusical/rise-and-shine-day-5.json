@@ -1,0 +1,42 @@
+{
+    "Álbum": "Rise And Shine: Day 5",
+    "URL": "https://riseandshinemusical.com/album/rise-and-shine-day-5",
+    "Artista": "Jed Davis",
+    "Editora": "Jed Davis",
+    "Palavras Chave": [
+        "Rock",
+        "Soundtrack",
+        "indie",
+        "musical",
+        "pop",
+        "rock",
+        "soundtrack",
+        "theater",
+        "Saratoga Springs"
+    ],
+    "Preço": "4 USD",
+    "Créditos": "Words and music by Jed Davis\r\nStory by Arturo Vega and Jed Davis\r\n\r\nSpecial thanks to Tim Latham\r\nPresented in loving memory of Arturo Vega, 1947-2013",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "With Love From America",
+            "URL": "https://riseandshinemusical.com/track/with-love-from-america"
+        },
+        {
+            "Número": 2,
+            "Título": "The Edge Of Chaos",
+            "URL": "https://riseandshinemusical.com/track/the-edge-of-chaos"
+        },
+        {
+            "Número": 3,
+            "Título": "My Brother's On A One-Way Flight To Heaven (reprise)",
+            "URL": "https://riseandshinemusical.com/track/my-brothers-on-a-one-way-flight-to-heaven-reprise"
+        },
+        {
+            "Número": 4,
+            "Título": "Bottom Of The Rainbow/Love Wins",
+            "URL": "https://riseandshinemusical.com/track/bottom-of-the-rainbow-love-wins"
+        }
+    ]
+}

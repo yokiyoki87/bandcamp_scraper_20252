@@ -1,0 +1,43 @@
+{
+    "Álbum": "4 Track Demo",
+    "URL": "https://justifyallmeans.bandcamp.com/album/4-track-demo",
+    "Artista": "Justify All Means",
+    "Editora": "Justify All Means",
+    "Palavras Chave": [
+        "All",
+        "Compromise",
+        "Demo",
+        "Justify",
+        "Means",
+        "Punk",
+        "Recordings",
+        "hardcore",
+        "hardcore punk",
+        "hc",
+        "Hengelo"
+    ],
+    "Preço": "3 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Justify All Means - Set Your Goals",
+            "URL": "https://justifyallmeans.bandcamp.com/track/justify-all-means-set-your-goals"
+        },
+        {
+            "Número": 2,
+            "Título": "Justify All Means - No Turning Back",
+            "URL": "https://justifyallmeans.bandcamp.com/track/justify-all-means-no-turning-back"
+        },
+        {
+            "Número": 3,
+            "Título": "Justify All Means - Live Fast Stay Young",
+            "URL": "https://justifyallmeans.bandcamp.com/track/justify-all-means-live-fast-stay-young"
+        },
+        {
+            "Número": 4,
+            "Título": "Justify All Means - Think For Yourself",
+            "URL": "https://justifyallmeans.bandcamp.com/track/justify-all-means-think-for-yourself"
+        }
+    ]
+}

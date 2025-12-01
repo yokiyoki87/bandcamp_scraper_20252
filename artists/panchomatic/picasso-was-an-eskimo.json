@@ -1,0 +1,34 @@
+{
+    "Álbum": "Picasso was an eskimo",
+    "URL": "https://panchomatic.bandcamp.com/album/picasso-was-an-eskimo",
+    "Artista": "Panchomatic",
+    "Editora": "Panchomatic",
+    "Palavras Chave": [
+        "Folk",
+        "Pop Punk",
+        "acoustic",
+        "all",
+        "alternative",
+        "folk pop",
+        "folk punk",
+        "indie",
+        "pop",
+        "pop folk",
+        "Avranches"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "It's a single.",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Picasso was",
+            "URL": "https://panchomatic.bandcamp.com/track/picasso-was"
+        },
+        {
+            "Número": 2,
+            "Título": "Eskimo",
+            "URL": "https://panchomatic.bandcamp.com/track/eskimo"
+        }
+    ]
+}

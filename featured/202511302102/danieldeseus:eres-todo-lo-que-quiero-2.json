@@ -1,0 +1,62 @@
+{
+    "Álbum": "ERES TODO LO QUE QUIERO",
+    "URL": "https://danieldeseus.bandcamp.com/album/eres-todo-lo-que-quiero-2",
+    "Artista": "Daniel Deseus",
+    "Editora": "Daniel Deseus",
+    "Palavras Chave": [
+        "All",
+        "Alternative",
+        "Electronic",
+        "Experimental",
+        "Pop",
+        "Rock",
+        "love",
+        "pop-rock",
+        "Murcia"
+    ],
+    "Preço": "12 EUR",
+    "Descrição": "https://www.youtube.com/watch?v=hZosq8I4rVI&list=PLm_9o_igPL7UIUV8VdmHvs_yNyeRQVMWg&index=3&ab_channel=DanielDeseus",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "CON LA CABEZA EN LAS NUBES",
+            "URL": "https://danieldeseus.bandcamp.com/track/con-la-cabeza-en-las-nubes"
+        },
+        {
+            "Número": 2,
+            "Título": "LA VERDAD ES CRUEL",
+            "URL": "https://danieldeseus.bandcamp.com/track/la-verdad-es-cruel-2"
+        },
+        {
+            "Número": 3,
+            "Título": "FUENTE DE LA ETERNA JUVENTUD",
+            "URL": "https://danieldeseus.bandcamp.com/track/fuente-de-la-eterna-juventud"
+        },
+        {
+            "Número": 4,
+            "Título": "DESEO",
+            "URL": "https://danieldeseus.bandcamp.com/track/deseo"
+        },
+        {
+            "Número": 5,
+            "Título": "ERES TODO LO QUE QUIERO",
+            "URL": "https://danieldeseus.bandcamp.com/track/eres-todo-lo-que-quiero-2"
+        },
+        {
+            "Número": 6,
+            "Título": "...",
+            "URL": "https://danieldeseus.bandcamp.com/track/-"
+        },
+        {
+            "Número": 7,
+            "Título": "DANZA LA REALIDAD",
+            "URL": "https://danieldeseus.bandcamp.com/track/danza-la-realidad"
+        },
+        {
+            "Número": 8,
+            "Título": "MAGIA POTAJIA",
+            "URL": "https://danieldeseus.bandcamp.com/track/magia-potajia"
+        }
+    ]
+}

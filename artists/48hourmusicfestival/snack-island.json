@@ -1,0 +1,35 @@
+{
+    "Álbum": "Snack Island",
+    "URL": "https://48hourmusicfestival.bandcamp.com/album/snack-island",
+    "Artista": "48 Hour Music Festival",
+    "Editora": "48 Hour Music Festival",
+    "Palavras Chave": [
+        "All",
+        "Portland"
+    ],
+    "Preço": "Grátis",
+    "Créditos": "Snack Island is:\r\nVince Nez\r\nStu Girly\r\nOscar Romero\r\nMelynda Amann\r\nDerek Gierhan\r\n\r\nRecorded and Mastered at Acadia Recordings, Portland Me. by Marc Bartholemew. Design/layout by Zachary E. Howard",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Escape From Snack Island",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/escape-from-snack-island"
+        },
+        {
+            "Número": 2,
+            "Título": "Never Give You Space",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/never-give-you-space"
+        },
+        {
+            "Número": 3,
+            "Título": "It's All Over Now",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/its-all-over-now"
+        },
+        {
+            "Número": 4,
+            "Título": "Ned and Gary",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/ned-and-gary"
+        }
+    ]
+}

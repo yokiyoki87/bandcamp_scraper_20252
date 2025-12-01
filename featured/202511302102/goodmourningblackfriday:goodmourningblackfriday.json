@@ -1,0 +1,43 @@
+{
+    "Álbum": "goodmourningblackfriday",
+    "URL": "https://goodmourningblackfriday.bandcamp.com/album/goodmourningblackfriday",
+    "Artista": "goodmourningblackfriday",
+    "Editora": "goodmourningblackfriday",
+    "Palavras Chave": [
+        "Alternative",
+        "Metal",
+        "all",
+        "emoviolence",
+        "hardcore",
+        "El Paso"
+    ],
+    "Preço": "1 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Serenity (intro)",
+            "URL": "https://goodmourningblackfriday.bandcamp.com/track/serenity-intro"
+        },
+        {
+            "Número": 2,
+            "Título": "Nightwolf",
+            "URL": "https://goodmourningblackfriday.bandcamp.com/track/nightwolf"
+        },
+        {
+            "Número": 3,
+            "Título": "Moon to my Sea",
+            "URL": "https://goodmourningblackfriday.bandcamp.com/track/moon-to-my-sea"
+        },
+        {
+            "Número": 4,
+            "Título": "An Unmarked Grave",
+            "URL": "https://goodmourningblackfriday.bandcamp.com/track/an-unmarked-grave"
+        },
+        {
+            "Número": 5,
+            "Título": "Reminisce (demo)",
+            "URL": "https://goodmourningblackfriday.bandcamp.com/track/reminisce-demo"
+        }
+    ]
+}

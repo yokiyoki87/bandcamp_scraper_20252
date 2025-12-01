@@ -1,0 +1,54 @@
+{
+    "Álbum": "KwikTrax Sampler",
+    "URL": "https://kwiktrax.bandcamp.com/album/kwiktrax-sampler",
+    "Artista": "Various Artists",
+    "Editora": "KwikTrax",
+    "Palavras Chave": [
+        "All",
+        "Boulder",
+        "Denver",
+        "Pop",
+        "Recording Studio",
+        "a cappella",
+        "guitar",
+        "sequence",
+        "singer-songwriter",
+        "vocal",
+        "Colorado"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "KwikTrax sampler",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Waka Waka",
+            "URL": "https://kwiktrax.bandcamp.com/track/waka-waka"
+        },
+        {
+            "Número": 2,
+            "Título": "Sleepyhead",
+            "URL": "https://kwiktrax.bandcamp.com/track/sleepyhead"
+        },
+        {
+            "Número": 3,
+            "Título": "Yerushalayim Shel Zahav",
+            "URL": "https://kwiktrax.bandcamp.com/track/yerushalayim-shel-zahav"
+        },
+        {
+            "Número": 4,
+            "Título": "Aquarium",
+            "URL": "https://kwiktrax.bandcamp.com/track/aquarium"
+        },
+        {
+            "Número": 5,
+            "Título": "Brick Street Encounter",
+            "URL": "https://kwiktrax.bandcamp.com/track/brick-street-encounter"
+        },
+        {
+            "Número": 6,
+            "Título": "Hold Your Ground",
+            "URL": "https://kwiktrax.bandcamp.com/track/hold-your-ground"
+        }
+    ]
+}

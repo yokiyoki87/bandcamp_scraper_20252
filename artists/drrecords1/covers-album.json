@@ -1,0 +1,31 @@
+{
+    "Álbum": "COVERS ALBUM",
+    "URL": "https://drrecords1.bandcamp.com/album/covers-album",
+    "Artista": "DRrecords",
+    "Editora": "DRrecords",
+    "Palavras Chave": [
+        "All",
+        "Alternative",
+        "East Los Angeles"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "The DRrecords crew cover some of their favorite songs.",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Boarderline by Madonna",
+            "URL": "https://drrecords1.bandcamp.com/track/boarderline-by-madonna"
+        },
+        {
+            "Número": 2,
+            "Título": "About A Girl by Nirvana",
+            "URL": "https://drrecords1.bandcamp.com/track/about-a-girl-by-nirvana"
+        },
+        {
+            "Número": 3,
+            "Título": "Chicken Huntin' by Insane Clown Posse",
+            "URL": "https://drrecords1.bandcamp.com/track/chicken-huntin-by-insane-clown-posse"
+        }
+    ]
+}

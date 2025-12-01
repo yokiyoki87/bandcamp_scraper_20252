@@ -1,0 +1,60 @@
+{
+    "Álbum": "Grace",
+    "URL": "https://digitalbaconbits.bandcamp.com/album/grace",
+    "Artista": "O.B.",
+    "Editora": "Digital BaconBits",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Pennsylvania"
+    ],
+    "Preço": "7 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Dream",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/dream"
+        },
+        {
+            "Número": 2,
+            "Título": "Disconnect",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/disconnect"
+        },
+        {
+            "Número": 3,
+            "Título": "Echoes",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/echoes"
+        },
+        {
+            "Número": 4,
+            "Título": "End",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/end"
+        },
+        {
+            "Número": 5,
+            "Título": "Garden",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/garden"
+        },
+        {
+            "Número": 6,
+            "Título": "Gems",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/gems"
+        },
+        {
+            "Número": 7,
+            "Título": "Grass",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/grass"
+        },
+        {
+            "Número": 8,
+            "Título": "Piano",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/piano"
+        },
+        {
+            "Número": 9,
+            "Título": "Streets",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/streets"
+        }
+    ]
+}

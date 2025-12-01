@@ -1,0 +1,55 @@
+{
+    "Álbum": "Songs From the Mid-Aughts",
+    "URL": "https://dolman.bandcamp.com/album/songs-from-the-mid-aughts",
+    "Artista": "Dolman",
+    "Editora": "Hatch Records Berlin",
+    "Palavras Chave": [
+        "Alternative",
+        "all",
+        "Berlin"
+    ],
+    "Preço": "5 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Walls Of Rock and Roll",
+            "URL": "https://dolman.bandcamp.com/track/walls-of-rock-and-roll"
+        },
+        {
+            "Número": 2,
+            "Título": "provence",
+            "URL": "https://dolman.bandcamp.com/track/provence"
+        },
+        {
+            "Número": 3,
+            "Título": "Big Sky",
+            "URL": "https://dolman.bandcamp.com/track/big-sky"
+        },
+        {
+            "Número": 4,
+            "Título": "It happens all the time",
+            "URL": "https://dolman.bandcamp.com/track/it-happens-all-the-time"
+        },
+        {
+            "Número": 5,
+            "Título": "el corazon y el sangre",
+            "URL": "https://dolman.bandcamp.com/track/el-corazon-y-el-sangre"
+        },
+        {
+            "Número": 6,
+            "Título": "illuminate the illuminati",
+            "URL": "https://dolman.bandcamp.com/track/illuminate-the-illuminati"
+        },
+        {
+            "Número": 7,
+            "Título": "A song can change the world",
+            "URL": "https://dolman.bandcamp.com/track/a-song-can-change-the-world"
+        },
+        {
+            "Número": 8,
+            "Título": "couple rules",
+            "URL": "https://dolman.bandcamp.com/track/couple-rules"
+        }
+    ]
+}

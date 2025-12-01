@@ -1,0 +1,28 @@
+{
+    "Álbum": "At the Planetarium",
+    "URL": "https://spacemakeah.bandcamp.com/album/at-the-planetarium",
+    "Artista": "Space-Make-Ah",
+    "Editora": "Space-Make-Ah",
+    "Palavras Chave": [
+        "Hip-Hop/Rap",
+        "all",
+        "hip hop",
+        "soundtrack",
+        "space",
+        "Seattle"
+    ],
+    "Preço": "1 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Planetarium",
+            "URL": "https://spacemakeah.bandcamp.com/track/planetarium"
+        },
+        {
+            "Número": 2,
+            "Título": "Space Camp 2: Are we Alone in the Universe? (Instramental)",
+            "URL": "https://spacemakeah.bandcamp.com/track/space-camp-2-are-we-alone-in-the-universe-instramental"
+        }
+    ]
+}

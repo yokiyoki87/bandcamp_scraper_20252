@@ -1,0 +1,59 @@
+{
+    "Álbum": "#handmade",
+    "URL": "https://jahzzar.bandcamp.com/album/handmade",
+    "Artista": "Jahzzar",
+    "Editora": "Jahzzar",
+    "Palavras Chave": [
+        "Acoustic",
+        "All",
+        "Alternative",
+        "ambient",
+        "dream pop",
+        "electro",
+        "folk",
+        "folkrock",
+        "indie folk",
+        "instrumental",
+        "post-folk",
+        "Gijón"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "Attribution Share Alike",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Curves",
+            "URL": "https://jahzzar.bandcamp.com/track/curves"
+        },
+        {
+            "Número": 2,
+            "Título": "Main Square",
+            "URL": "https://jahzzar.bandcamp.com/track/main-square"
+        },
+        {
+            "Número": 3,
+            "Título": "Dew",
+            "URL": "https://jahzzar.bandcamp.com/track/dew"
+        },
+        {
+            "Número": 4,
+            "Título": "Bloom",
+            "URL": "https://jahzzar.bandcamp.com/track/bloom"
+        },
+        {
+            "Número": 5,
+            "Título": "Reunion",
+            "URL": "https://jahzzar.bandcamp.com/track/reunion"
+        },
+        {
+            "Número": 6,
+            "Título": "SeeUSoon",
+            "URL": "https://jahzzar.bandcamp.com/track/seeusoon"
+        },
+        {
+            "Número": 7,
+            "Título": "Wound",
+            "URL": "https://jahzzar.bandcamp.com/track/wound"
+        }
+    ]
+}

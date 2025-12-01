@@ -1,0 +1,33 @@
+{
+    "Álbum": "Would you like $1 or $2?",
+    "URL": "https://goodmourningblackfriday.bandcamp.com/album/would-you-like-1-or-2",
+    "Artista": "goodmourningblackfriday",
+    "Editora": "goodmourningblackfriday",
+    "Palavras Chave": [
+        "Alternative",
+        "Metal",
+        "all",
+        "emoviolence",
+        "hardcore",
+        "El Paso"
+    ],
+    "Preço": "1 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Lin Manuel Miranda",
+            "URL": "https://goodmourningblackfriday.bandcamp.com/track/lin-manuel-miranda"
+        },
+        {
+            "Número": 2,
+            "Título": "Hotel Fuck the Eagles",
+            "URL": "https://goodmourningblackfriday.bandcamp.com/track/hotel-fuck-the-eagles"
+        },
+        {
+            "Número": 3,
+            "Título": "Waffle House Warzone",
+            "URL": "https://goodmourningblackfriday.bandcamp.com/track/waffle-house-warzone"
+        }
+    ]
+}

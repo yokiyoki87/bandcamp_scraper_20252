@@ -1,0 +1,59 @@
+{
+    "Álbum": "Hair Jazz",
+    "URL": "https://pfin.bandcamp.com/album/hair-jazz",
+    "Artista": "Patrick Finley and his Robot Army",
+    "Editora": "Patrick Finley and his Robot Army",
+    "Palavras Chave": [
+        "Soundtrack",
+        "all",
+        "film",
+        "folk",
+        "jazz",
+        "rock",
+        "Portland"
+    ],
+    "Preço": "7 USD",
+    "Direitos Autorais": "Attribution Non Commercial Share Alike",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Wa'a Ba'o",
+            "URL": "https://pfin.bandcamp.com/track/waa-bao"
+        },
+        {
+            "Número": 2,
+            "Título": "The Keep",
+            "URL": "https://pfin.bandcamp.com/track/the-keep"
+        },
+        {
+            "Número": 3,
+            "Título": "Monstertruckificated",
+            "URL": "https://pfin.bandcamp.com/track/monstertruckificated"
+        },
+        {
+            "Número": 4,
+            "Título": "Mottles",
+            "URL": "https://pfin.bandcamp.com/track/mottles"
+        },
+        {
+            "Número": 5,
+            "Título": "Last Lily (feat. Dan Hickey)",
+            "URL": "https://pfin.bandcamp.com/track/last-lily-feat-dan-hickey"
+        },
+        {
+            "Número": 6,
+            "Título": "Xanthan",
+            "URL": "https://pfin.bandcamp.com/track/xanthan"
+        },
+        {
+            "Número": 7,
+            "Título": "Thunder (feat. Dan Hickey)",
+            "URL": "https://pfin.bandcamp.com/track/thunder-feat-dan-hickey"
+        },
+        {
+            "Número": 8,
+            "Título": "Beware of Darkness",
+            "URL": "https://pfin.bandcamp.com/track/beware-of-darkness"
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "Álbum": "Up the river",
+    "URL": "https://dolman.bandcamp.com/album/up-the-river",
+    "Artista": "Hatch Records Berlin",
+    "Editora": "Hatch Records Berlin",
+    "Palavras Chave": [
+        "Alternative",
+        "all",
+        "Berlin"
+    ],
+    "Preço": "5 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "No Fires After June",
+            "URL": "https://dolman.bandcamp.com/track/no-fires-after-june"
+        },
+        {
+            "Número": 2,
+            "Título": "Talkin' Easy Chair Hands Off Blues",
+            "URL": "https://dolman.bandcamp.com/track/talkin-easy-chair-hands-off-blues"
+        },
+        {
+            "Número": 3,
+            "Título": "I Know My Heartbraker",
+            "URL": "https://dolman.bandcamp.com/track/i-know-my-heartbraker"
+        },
+        {
+            "Número": 4,
+            "Título": "Troubles (Traditional American)",
+            "URL": "https://dolman.bandcamp.com/track/troubles-traditional-american"
+        },
+        {
+            "Número": 5,
+            "Título": "Owe Me Nothing",
+            "URL": "https://dolman.bandcamp.com/track/owe-me-nothing-2"
+        }
+    ]
+}

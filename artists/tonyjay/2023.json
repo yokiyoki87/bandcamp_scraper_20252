@@ -1,0 +1,49 @@
+{
+    "Álbum": "2023",
+    "URL": "https://tonyjay.bandcamp.com/album/2023",
+    "Artista": "Tony Jay",
+    "Editora": "Tony Jay",
+    "Palavras Chave": [
+        "Pop",
+        "all",
+        "alone",
+        "none",
+        "solitary",
+        "teardrops",
+        "San Francisco"
+    ],
+    "Preço": "6.66 USD",
+    "Direitos Autorais": "Attribution Non Commercial Share Alike",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "through the glass",
+            "URL": "https://tonyjay.bandcamp.com/track/through-the-glass"
+        },
+        {
+            "Número": 2,
+            "Título": "as the curtain hangs",
+            "URL": "https://tonyjay.bandcamp.com/track/as-the-curtain-hangs"
+        },
+        {
+            "Número": 3,
+            "Título": "sleep the days away",
+            "URL": "https://tonyjay.bandcamp.com/track/sleep-the-days-away"
+        },
+        {
+            "Número": 4,
+            "Título": "treasury of reveries",
+            "URL": "https://tonyjay.bandcamp.com/track/treasury-of-reveries"
+        },
+        {
+            "Número": 5,
+            "Título": "wishing water",
+            "URL": "https://tonyjay.bandcamp.com/track/wishing-water"
+        },
+        {
+            "Número": 6,
+            "Título": "your world",
+            "URL": "https://tonyjay.bandcamp.com/track/your-world"
+        }
+    ]
+}

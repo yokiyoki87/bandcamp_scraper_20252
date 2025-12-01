@@ -1,0 +1,28 @@
+{
+    "Álbum": "Untitled",
+    "URL": "https://staceysexton.bandcamp.com/album/untitled",
+    "Artista": "Stacey Sexton",
+    "Editora": "Stacey Sexton",
+    "Palavras Chave": [
+        "Ambient",
+        "Electronic",
+        "Experimental",
+        "House",
+        "Techno",
+        "Montreal"
+    ],
+    "Preço": "4 CAD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Crying In Da Pub",
+            "URL": "https://staceysexton.bandcamp.com/track/crying-in-da-pub"
+        },
+        {
+            "Número": 2,
+            "Título": "Holding Onto",
+            "URL": "https://staceysexton.bandcamp.com/track/holding-onto"
+        }
+    ]
+}

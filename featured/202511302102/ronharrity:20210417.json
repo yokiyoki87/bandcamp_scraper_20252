@@ -1,0 +1,40 @@
+{
+    "Álbum": "2021.04.17",
+    "URL": "https://ronharrity.bandcamp.com/album/20210417",
+    "Artista": "Ron Harrity",
+    "Editora": "Ron Harrity",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "eurorack",
+        "experimental",
+        "generative",
+        "modular synthesis",
+        "monome",
+        "norns",
+        "ruby tuesday",
+        "sound art",
+        "sound design",
+        "Maine"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "3 pieces for spring 2021. Recorded live over a few days with roughly the same patch: Monome Norns running the Zellen script sequencing the Harmonic Oscillator, DPO, and Just Friends > heavily modulated Mimeophon and Erbe-verb.",
+    "Direitos Autorais": "Attribution Non Commercial No Derivatives",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "2021.04.19a",
+            "URL": "https://ronharrity.bandcamp.com/track/20210419a"
+        },
+        {
+            "Número": 2,
+            "Título": "2021.04.16b",
+            "URL": "https://ronharrity.bandcamp.com/track/20210416b"
+        },
+        {
+            "Número": 3,
+            "Título": "2021.04.19b",
+            "URL": "https://ronharrity.bandcamp.com/track/20210419b"
+        }
+    ]
+}

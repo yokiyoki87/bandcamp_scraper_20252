@@ -1,0 +1,42 @@
+{
+    "Álbum": "Cake Songs",
+    "URL": "https://bcallskas.bandcamp.com/album/cake-songs",
+    "Artista": "BC Allskas",
+    "Editora": "BC Allskas",
+    "Palavras Chave": [
+        "Hip Hop",
+        "Reggae",
+        "Ska",
+        "Swing",
+        "United Kingdom"
+    ],
+    "Preço": "4 GBP",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "The Answers",
+            "URL": "https://bcallskas.bandcamp.com/track/the-answers"
+        },
+        {
+            "Número": 2,
+            "Título": "We Shall Say Ha Ha",
+            "URL": "https://bcallskas.bandcamp.com/track/we-shall-say-ha-ha"
+        },
+        {
+            "Número": 3,
+            "Título": "The Dancehall Call",
+            "URL": "https://bcallskas.bandcamp.com/track/the-dancehall-call"
+        },
+        {
+            "Número": 4,
+            "Título": "In Fear",
+            "URL": "https://bcallskas.bandcamp.com/track/in-fear"
+        },
+        {
+            "Número": 5,
+            "Título": "Bitten",
+            "URL": "https://bcallskas.bandcamp.com/track/bitten"
+        }
+    ]
+}

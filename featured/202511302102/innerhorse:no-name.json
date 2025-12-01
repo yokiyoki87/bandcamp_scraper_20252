@@ -1,0 +1,35 @@
+{
+    "Álbum": "no name",
+    "URL": "https://innerhorse.bandcamp.com/album/no-name",
+    "Artista": "INNERHORSE",
+    "Editora": "INNERHORSE",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Kansas City"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "veins",
+            "URL": "https://innerhorse.bandcamp.com/track/veins-3"
+        },
+        {
+            "Número": 2,
+            "Título": "smoke signals",
+            "URL": "https://innerhorse.bandcamp.com/track/smoke-signals-2"
+        },
+        {
+            "Número": 3,
+            "Título": "big hurry",
+            "URL": "https://innerhorse.bandcamp.com/track/big-hurry-2"
+        },
+        {
+            "Número": 4,
+            "Título": "next time i see you",
+            "URL": "https://innerhorse.bandcamp.com/track/next-time-i-see-you-2"
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "Álbum": "VCR",
+    "URL": "https://48hourmusicfestival.bandcamp.com/album/vcr",
+    "Artista": "VCR",
+    "Editora": "48 Hour Music Festival",
+    "Palavras Chave": [
+        "All",
+        "Portland"
+    ],
+    "Preço": "Grátis",
+    "Créditos": "Joe Martignetti: Guitars\r\nGalen Richmond: Keys, Electronics\r\nKevin 'BOO' Leavitt: Vox\r\nMike Cunnane: Drums",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Night Driver",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/night-driver"
+        },
+        {
+            "Número": 2,
+            "Título": "Ladder of Fire",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/ladder-of-fire"
+        },
+        {
+            "Número": 3,
+            "Título": "XO",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/xo"
+        },
+        {
+            "Número": 4,
+            "Título": "White Whale",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/white-whale"
+        },
+        {
+            "Número": 5,
+            "Título": "Santa Land",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/santa-land"
+        },
+        {
+            "Número": 6,
+            "Título": "Xpert Lover",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/xpert-lover"
+        }
+    ]
+}

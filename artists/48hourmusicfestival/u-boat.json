@@ -1,0 +1,39 @@
+{
+    "Álbum": "U-Boat",
+    "URL": "https://48hourmusicfestival.bandcamp.com/album/u-boat",
+    "Artista": "48 Hour Music Festival",
+    "Editora": "48 Hour Music Festival",
+    "Palavras Chave": [
+        "All",
+        "Portland"
+    ],
+    "Créditos": "U-Boat: Tyler Jackson, Ryan Owens, Jon Bangs, Dominic Grosso",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "My Lord",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/my-lord"
+        },
+        {
+            "Número": 2,
+            "Título": "Black Magic",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/black-magic"
+        },
+        {
+            "Número": 3,
+            "Título": "Ghud",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/ghud"
+        },
+        {
+            "Número": 4,
+            "Título": "Poor You",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/poor-you"
+        },
+        {
+            "Número": 5,
+            "Título": "Rooster",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/rooster"
+        }
+    ]
+}

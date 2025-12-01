@@ -1,0 +1,29 @@
+{
+    "Álbum": "Marimba",
+    "URL": "https://marimba.bandcamp.com/album/marimba",
+    "Artista": "Marimba",
+    "Editora": "Marimba",
+    "Palavras Chave": [
+        "All",
+        "Delta Blues",
+        "Devotional",
+        "Trance",
+        "Berlin"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "Marimba is Delmore Fx and Bob Yogas\r\nC-40\r\n50 copies \r\nd.a.s. 016 \r\n2013\r\nbuy the tape here: http://co-bay.com/dasandereselbst/",
+    "Créditos": "artwork eliab\r\nmaster bob yogas",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "side A",
+            "URL": "https://marimba.bandcamp.com/track/side-a"
+        },
+        {
+            "Número": 2,
+            "Título": "side B",
+            "URL": "https://marimba.bandcamp.com/track/side-b"
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "Álbum": "A. Let's go! AA. Love is ALL",
+    "URL": "https://dreboeth-wen.bandcamp.com/album/a-lets-go-aa-love-is-all",
+    "Artista": "dreboeth-wen",
+    "Editora": "dreboeth-wen",
+    "Palavras Chave": [
+        "Rock",
+        "all",
+        "alternative",
+        "dreboeth",
+        "dreboeth-wen",
+        "go",
+        "indie",
+        "is",
+        "lets",
+        "love",
+        "pop",
+        "rock",
+        "wen",
+        "world",
+        "UK"
+    ],
+    "Preço": "1 GBP",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Let's go!",
+            "URL": "https://dreboeth-wen.bandcamp.com/track/lets-go"
+        },
+        {
+            "Número": 2,
+            "Título": "Love is ALL",
+            "URL": "https://dreboeth-wen.bandcamp.com/track/love-is-all"
+        },
+        {
+            "Número": 3,
+            "Título": "Let's go! (reprise)",
+            "URL": "https://dreboeth-wen.bandcamp.com/track/lets-go-reprise"
+        }
+    ]
+}

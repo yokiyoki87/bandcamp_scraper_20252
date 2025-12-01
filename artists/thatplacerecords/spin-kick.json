@@ -1,0 +1,46 @@
+{
+    "Álbum": "Spin kick",
+    "URL": "https://thatplacerecords.bandcamp.com/album/spin-kick",
+    "Artista": "House Mannequin presents Love Comedy",
+    "Editora": "That Place records",
+    "Palavras Chave": [
+        "Deep House",
+        "Electronic",
+        "House",
+        "Japan",
+        "Nu Disco",
+        "acid",
+        "all",
+        "deep",
+        "disco",
+        "japanese",
+        "neo-disco",
+        "techno",
+        "tokyo",
+        "Berlin"
+    ],
+    "Preço": "5 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Bank B",
+            "URL": "https://thatplacerecords.bandcamp.com/track/bank-b"
+        },
+        {
+            "Número": 2,
+            "Título": "ZENON CLASSIC",
+            "URL": "https://thatplacerecords.bandcamp.com/track/zenon-classic"
+        },
+        {
+            "Número": 3,
+            "Título": "ROCK LIFE",
+            "URL": "https://thatplacerecords.bandcamp.com/track/rock-life"
+        },
+        {
+            "Número": 4,
+            "Título": "ROCK LIFE (SKIM)",
+            "URL": "https://thatplacerecords.bandcamp.com/track/rock-life-skim"
+        }
+    ]
+}

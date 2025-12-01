@@ -1,0 +1,56 @@
+{
+    "Álbum": "oh no",
+    "URL": "https://digitalbaconbits.bandcamp.com/album/oh-no",
+    "Artista": "O.B.",
+    "Editora": "Digital BaconBits",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Pennsylvania"
+    ],
+    "Preço": "7 USD",
+    "Descrição": "art by Pawel Czerwinski",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "star v2",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/star-v2"
+        },
+        {
+            "Número": 2,
+            "Título": "Totk",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/totk"
+        },
+        {
+            "Número": 3,
+            "Título": "can u see me now?",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/can-u-see-me-now"
+        },
+        {
+            "Número": 4,
+            "Título": "castle",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/castle"
+        },
+        {
+            "Número": 5,
+            "Título": "wings",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/wings"
+        },
+        {
+            "Número": 6,
+            "Título": "settlement",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/settlement"
+        },
+        {
+            "Número": 7,
+            "Título": "Aqua",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/aqua"
+        },
+        {
+            "Número": 8,
+            "Título": "race",
+            "URL": "https://digitalbaconbits.bandcamp.com/track/race"
+        }
+    ]
+}

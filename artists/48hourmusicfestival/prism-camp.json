@@ -1,0 +1,40 @@
+{
+    "Álbum": "Prism Camp",
+    "URL": "https://48hourmusicfestival.bandcamp.com/album/prism-camp",
+    "Artista": "48 Hour Music Festival",
+    "Editora": "48 Hour Music Festival",
+    "Palavras Chave": [
+        "All",
+        "Portland"
+    ],
+    "Preço": "Grátis",
+    "Créditos": "Prism Camp is:\r\nPeri Broadbent\r\nRachel Henthorn\r\nGina Bartholemew\r\nLeif Sherman Curtis\r\n\r\nRecorded and Mastered at Acadia Recordings, Portland Me. by Marc Bartholemew. Design/layout by Zachary E. Howard",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Psychosis",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/psychosis"
+        },
+        {
+            "Número": 2,
+            "Título": "Space",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/space"
+        },
+        {
+            "Número": 3,
+            "Título": "Hypnotize",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/hypnotize"
+        },
+        {
+            "Número": 4,
+            "Título": "Earth",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/earth"
+        },
+        {
+            "Número": 5,
+            "Título": "Space Reprise",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/space-reprise"
+        }
+    ]
+}

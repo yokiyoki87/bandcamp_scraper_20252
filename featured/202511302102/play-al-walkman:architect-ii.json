@@ -1,0 +1,30 @@
+{
+    "Álbum": "Architect II",
+    "URL": "https://play-al-walkman.bandcamp.com/album/architect-ii",
+    "Artista": "Stefan",
+    "Editora": "Stefan",
+    "Palavras Chave": [
+        "All",
+        "Experimental",
+        "Bogota"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "You're Stuck In My Head",
+            "URL": "https://play-al-walkman.bandcamp.com/track/youre-stuck-in-my-head"
+        },
+        {
+            "Número": 2,
+            "Título": "I've Got The Blues On",
+            "URL": "https://play-al-walkman.bandcamp.com/track/ive-got-the-blues-on"
+        },
+        {
+            "Número": 3,
+            "Título": "Afuera El Mundo Arde",
+            "URL": "https://play-al-walkman.bandcamp.com/track/afuera-el-mundo-arde"
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "Álbum": "2020.05.21",
+    "URL": "https://ronharrity.bandcamp.com/track/20200521",
+    "Artista": "Ron Harrity",
+    "Editora": "Ron Harrity",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "electronic",
+        "eurorack",
+        "experimental",
+        "game of life",
+        "modular synth",
+        "monome",
+        "spring",
+        "whimsical raps",
+        "zellen",
+        "Maine"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "Short piece for spring.\r\n\r\nUsing the Zellen script for Norns, clocking to Eurorack via crow and sequencing Just Friends in sound mode via i2c. Really enjoying this combo.",
+    "Direitos Autorais": "Attribution Non Commercial No Derivatives",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "2020.05.21",
+            "Duração": "04:41",
+            "URL": "https://ronharrity.bandcamp.com/track/20200521"
+        }
+    ]
+}

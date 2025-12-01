@@ -1,0 +1,44 @@
+{
+    "Álbum": "A Whole Fart Farm",
+    "URL": "https://thevampiresmn.bandcamp.com/album/a-whole-fart-farm",
+    "Artista": "The Vampires",
+    "Editora": "The Vampires",
+    "Palavras Chave": [
+        "All",
+        "Alternative",
+        "Electronic",
+        "Metal",
+        "Pop",
+        "Rock",
+        "Minnesota"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Just Decide",
+            "URL": "https://thevampiresmn.bandcamp.com/track/just-decide"
+        },
+        {
+            "Número": 2,
+            "Título": "Goodbye",
+            "URL": "https://thevampiresmn.bandcamp.com/track/goodbye-2"
+        },
+        {
+            "Número": 3,
+            "Título": "Ukee",
+            "URL": "https://thevampiresmn.bandcamp.com/track/ukee-2"
+        },
+        {
+            "Número": 4,
+            "Título": "Cool 2",
+            "URL": "https://thevampiresmn.bandcamp.com/track/cool-2-2"
+        },
+        {
+            "Número": 5,
+            "Título": "Downtempo 3",
+            "URL": "https://thevampiresmn.bandcamp.com/track/downtempo-3-2"
+        }
+    ]
+}

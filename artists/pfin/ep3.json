@@ -1,0 +1,29 @@
+{
+    "Álbum": "EP3",
+    "URL": "https://pfin.bandcamp.com/album/ep3",
+    "Artista": "Patrick Finley and his Robot Army",
+    "Editora": "Patrick Finley and his Robot Army",
+    "Palavras Chave": [
+        "Soundtrack",
+        "all",
+        "film",
+        "folk",
+        "jazz",
+        "rock",
+        "Portland"
+    ],
+    "Preço": "2 USD",
+    "Direitos Autorais": "Attribution Non Commercial Share Alike",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Azules",
+            "URL": "https://pfin.bandcamp.com/track/azules"
+        },
+        {
+            "Número": 2,
+            "Título": "Dark Matter",
+            "URL": "https://pfin.bandcamp.com/track/dark-matter"
+        }
+    ]
+}

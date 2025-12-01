@@ -1,0 +1,29 @@
+{
+    "Álbum": "The Air Is Cold Tonight",
+    "URL": "https://feicomodo.bandcamp.com/album/the-air-is-cold-tonight",
+    "Artista": "Fei Comodo",
+    "Editora": "Fei Comodo",
+    "Palavras Chave": [
+        "Rock",
+        "London"
+    ],
+    "Preço": "2.37 GBP",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "The Air Is Cold Tonight (edit)",
+            "URL": "https://feicomodo.bandcamp.com/track/the-air-is-cold-tonight-edit"
+        },
+        {
+            "Número": 2,
+            "Título": "24 (Pre-production demo)",
+            "URL": "https://feicomodo.bandcamp.com/track/24-pre-production-demo"
+        },
+        {
+            "Número": 3,
+            "Título": "The Air Is Cold Tonight (acoustic)",
+            "URL": "https://feicomodo.bandcamp.com/track/the-air-is-cold-tonight-acoustic"
+        }
+    ]
+}

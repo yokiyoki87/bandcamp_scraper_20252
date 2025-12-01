@@ -1,0 +1,45 @@
+{
+    "Álbum": "The Heist-EP",
+    "URL": "https://hootwisdom.bandcamp.com/album/the-heist-ep",
+    "Artista": "Phantomime",
+    "Editora": "Hoot/Wisdom Recordings",
+    "Palavras Chave": [
+        "All",
+        "Experimental",
+        "Boca Raton"
+    ],
+    "Preço": "2.99 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Masquerade",
+            "URL": "https://hootwisdom.bandcamp.com/track/masquerade"
+        },
+        {
+            "Número": 2,
+            "Título": "Invisible Hand",
+            "URL": "https://hootwisdom.bandcamp.com/track/invisible-hand"
+        },
+        {
+            "Número": 3,
+            "Título": "The Chauffer",
+            "URL": "https://hootwisdom.bandcamp.com/track/the-chauffer"
+        },
+        {
+            "Número": 4,
+            "Título": "Vanity Affair",
+            "URL": "https://hootwisdom.bandcamp.com/track/vanity-affair"
+        },
+        {
+            "Número": 5,
+            "Título": "Laodicea",
+            "URL": "https://hootwisdom.bandcamp.com/track/laodicea"
+        },
+        {
+            "Número": 6,
+            "Título": "Pail & Shovel",
+            "URL": "https://hootwisdom.bandcamp.com/track/pail-shovel"
+        }
+    ]
+}

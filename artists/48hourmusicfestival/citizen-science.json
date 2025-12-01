@@ -1,0 +1,35 @@
+{
+    "Álbum": "Citizen Science",
+    "URL": "https://48hourmusicfestival.bandcamp.com/album/citizen-science",
+    "Artista": "48 Hour Music Festival",
+    "Editora": "48 Hour Music Festival",
+    "Palavras Chave": [
+        "All",
+        "Portland"
+    ],
+    "Preço": "Grátis",
+    "Créditos": "Citizen Science: Devon Colella, Kate Cox, Said Cato King, Erik Winter, Lauryn Hottinger",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Book Ends",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/book-ends"
+        },
+        {
+            "Número": 2,
+            "Título": "Loungefied",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/loungefied"
+        },
+        {
+            "Número": 3,
+            "Título": "Monster Boogie",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/monster-boogie"
+        },
+        {
+            "Número": 4,
+            "Título": "Small Town",
+            "URL": "https://48hourmusicfestival.bandcamp.com/track/small-town"
+        }
+    ]
+}

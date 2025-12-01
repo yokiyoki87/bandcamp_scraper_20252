@@ -1,0 +1,38 @@
+{
+    "Álbum": "Trip Voyager",
+    "URL": "https://thatplacerecords.bandcamp.com/album/trip-voyager",
+    "Artista": "VFR",
+    "Editora": "That Place records",
+    "Palavras Chave": [
+        "Electronic",
+        "House",
+        "IDM",
+        "Tech House",
+        "acid",
+        "all",
+        "deep",
+        "dub",
+        "electro",
+        "techno",
+        "Berlin"
+    ],
+    "Preço": "4 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Lekerp",
+            "URL": "https://thatplacerecords.bandcamp.com/track/lekerp"
+        },
+        {
+            "Número": 2,
+            "Título": "Peopless",
+            "URL": "https://thatplacerecords.bandcamp.com/track/peopless"
+        },
+        {
+            "Número": 3,
+            "Título": "Catabase",
+            "URL": "https://thatplacerecords.bandcamp.com/track/catabase"
+        }
+    ]
+}

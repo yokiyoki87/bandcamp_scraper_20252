@@ -1,0 +1,35 @@
+{
+    "Álbum": "RLT LIVE @ FOKL 9-24-16",
+    "URL": "https://innerhorse.bandcamp.com/album/rlt-live-fokl-9-24-16",
+    "Artista": "INNERHORSE",
+    "Editora": "INNERHORSE",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Kansas City"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "naze",
+            "URL": "https://innerhorse.bandcamp.com/track/naze"
+        },
+        {
+            "Número": 2,
+            "Título": "cryptic taco",
+            "URL": "https://innerhorse.bandcamp.com/track/cryptic-taco"
+        },
+        {
+            "Número": 3,
+            "Título": "the crown",
+            "URL": "https://innerhorse.bandcamp.com/track/the-crown"
+        },
+        {
+            "Número": 4,
+            "Título": "prior",
+            "URL": "https://innerhorse.bandcamp.com/track/prior"
+        }
+    ]
+}

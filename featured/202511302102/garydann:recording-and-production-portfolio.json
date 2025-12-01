@@ -1,0 +1,55 @@
+{
+    "Álbum": "Recording and Production Portfolio",
+    "URL": "https://garydann.bandcamp.com/album/recording-and-production-portfolio",
+    "Artista": "gary dann",
+    "Editora": "gary dann",
+    "Palavras Chave": [
+        "Funk",
+        "all",
+        "Philadelphia"
+    ],
+    "Preço": "7 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "The Monkey",
+            "URL": "https://garydann.bandcamp.com/track/the-monkey"
+        },
+        {
+            "Número": 2,
+            "Título": "Played",
+            "URL": "https://garydann.bandcamp.com/track/played"
+        },
+        {
+            "Número": 3,
+            "Título": "Heartless",
+            "URL": "https://garydann.bandcamp.com/track/heartless"
+        },
+        {
+            "Número": 4,
+            "Título": "A New Surprise",
+            "URL": "https://garydann.bandcamp.com/track/a-new-surprise"
+        },
+        {
+            "Número": 5,
+            "Título": "Keep Your Mouth Clean",
+            "URL": "https://garydann.bandcamp.com/track/keep-your-mouth-clean"
+        },
+        {
+            "Número": 6,
+            "Título": "Four OZs",
+            "URL": "https://garydann.bandcamp.com/track/four-ozs"
+        },
+        {
+            "Número": 7,
+            "Título": "Red Field",
+            "URL": "https://garydann.bandcamp.com/track/red-field"
+        },
+        {
+            "Número": 8,
+            "Título": "Pass Away",
+            "URL": "https://garydann.bandcamp.com/track/pass-away"
+        }
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "Álbum": "RENDER QUEUE",
+    "URL": "https://danieldeseus.bandcamp.com/album/render-queue-2",
+    "Artista": "Daniel Deseus",
+    "Editora": "Daniel Deseus",
+    "Palavras Chave": [
+        "All",
+        "Alternative",
+        "Electronic",
+        "Experimental",
+        "Pop",
+        "Rock",
+        "Murcia"
+    ],
+    "Preço": "12 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "NOiSER",
+            "URL": "https://danieldeseus.bandcamp.com/track/noiser"
+        },
+        {
+            "Número": 2,
+            "Título": "ANNHEDONiA",
+            "URL": "https://danieldeseus.bandcamp.com/track/annhedonia"
+        },
+        {
+            "Número": 3,
+            "Título": "TERRiTORiO PERDiDO",
+            "URL": "https://danieldeseus.bandcamp.com/track/territorio-perdido"
+        },
+        {
+            "Número": 4,
+            "Título": "MARTE",
+            "URL": "https://danieldeseus.bandcamp.com/track/marte"
+        },
+        {
+            "Número": 5,
+            "Título": "ESTACiÓN de PASO",
+            "URL": "https://danieldeseus.bandcamp.com/track/estaci-n-de-paso"
+        },
+        {
+            "Número": 6,
+            "Título": "Pharaoh´s Dream",
+            "URL": "https://danieldeseus.bandcamp.com/track/pharaoh-s-dream"
+        },
+        {
+            "Número": 7,
+            "Título": "VENUS",
+            "URL": "https://danieldeseus.bandcamp.com/track/venus"
+        },
+        {
+            "Número": 8,
+            "Título": "RENDER QUEUE",
+            "URL": "https://danieldeseus.bandcamp.com/track/render-queue"
+        }
+    ]
+}

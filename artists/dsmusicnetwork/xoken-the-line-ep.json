@@ -1,0 +1,36 @@
+{
+    "Álbum": "xOken - The Line EP",
+    "URL": "https://dsmusicnetwork.bandcamp.com/album/xoken-the-line-ep",
+    "Artista": "DSMusic",
+    "Editora": "DSMusic",
+    "Palavras Chave": [
+        "All",
+        "Electronic",
+        "all genres",
+        "Panama"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "The Line",
+            "URL": "https://dsmusicnetwork.bandcamp.com/track/the-line"
+        },
+        {
+            "Número": 2,
+            "Título": "Downwards",
+            "URL": "https://dsmusicnetwork.bandcamp.com/track/downwards"
+        },
+        {
+            "Número": 3,
+            "Título": "Dreaming",
+            "URL": "https://dsmusicnetwork.bandcamp.com/track/dreaming"
+        },
+        {
+            "Número": 4,
+            "Título": "Mainstream Memory",
+            "URL": "https://dsmusicnetwork.bandcamp.com/track/mainstream-memory"
+        }
+    ]
+}

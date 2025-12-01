@@ -1,0 +1,65 @@
+{
+    "Álbum": "Peinture",
+    "URL": "https://rethem.bandcamp.com/album/peinture-2",
+    "Artista": "Rethem",
+    "Editora": "Rethem",
+    "Palavras Chave": [
+        "Alternative",
+        "all",
+        "France"
+    ],
+    "Preço": "1.50 EUR",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Peinture",
+            "URL": "https://rethem.bandcamp.com/track/peinture"
+        },
+        {
+            "Número": 2,
+            "Título": "Trou noir",
+            "URL": "https://rethem.bandcamp.com/track/trou-noir"
+        },
+        {
+            "Número": 3,
+            "Título": "ACTIVE !",
+            "URL": "https://rethem.bandcamp.com/track/active"
+        },
+        {
+            "Número": 4,
+            "Título": "Balade",
+            "URL": "https://rethem.bandcamp.com/track/balade"
+        },
+        {
+            "Número": 5,
+            "Título": "My soul is burning",
+            "URL": "https://rethem.bandcamp.com/track/my-soul-is-burning"
+        },
+        {
+            "Número": 6,
+            "Título": "Joy",
+            "URL": "https://rethem.bandcamp.com/track/joy"
+        },
+        {
+            "Número": 7,
+            "Título": "Rêve",
+            "URL": "https://rethem.bandcamp.com/track/r-ve"
+        },
+        {
+            "Número": 8,
+            "Título": "Colours",
+            "URL": "https://rethem.bandcamp.com/track/colours"
+        },
+        {
+            "Número": 9,
+            "Título": "Fuck off !",
+            "URL": "https://rethem.bandcamp.com/track/fuck-off"
+        },
+        {
+            "Número": 10,
+            "Título": "Window facing Polar X",
+            "URL": "https://rethem.bandcamp.com/track/window-facing-polar-x"
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "Álbum": "RLT - LIVE AT MINIBAR   8-9-18",
+    "URL": "https://innerhorse.bandcamp.com/album/rlt-live-at-minibar-8-9-18",
+    "Artista": "INNERHORSE",
+    "Editora": "INNERHORSE",
+    "Palavras Chave": [
+        "Experimental",
+        "all",
+        "Kansas City"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "thrush",
+            "URL": "https://innerhorse.bandcamp.com/track/thrush"
+        },
+        {
+            "Número": 2,
+            "Título": "thrumble",
+            "URL": "https://innerhorse.bandcamp.com/track/thrumble"
+        },
+        {
+            "Número": 3,
+            "Título": "blank song",
+            "URL": "https://innerhorse.bandcamp.com/track/blank-song"
+        }
+    ]
+}

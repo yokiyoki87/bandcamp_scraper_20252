@@ -1,0 +1,37 @@
+{
+    "Álbum": "Collection",
+    "URL": "https://pharo.bandcamp.com/album/collection",
+    "Artista": "B",
+    "Editora": "B",
+    "Palavras Chave": [
+        "All",
+        "Beats",
+        "Hip Hop",
+        "Hip hop",
+        "Instrumental",
+        "Piano",
+        "R&B/Soul",
+        "Soul",
+        "Leuven"
+    ],
+    "Preço": "Grátis",
+    "Descrição": "Collection of songs",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Soul",
+            "URL": "https://pharo.bandcamp.com/track/soul"
+        },
+        {
+            "Número": 2,
+            "Título": "Her Blues",
+            "URL": "https://pharo.bandcamp.com/track/her-blues"
+        },
+        {
+            "Número": 3,
+            "Título": "Free",
+            "URL": "https://pharo.bandcamp.com/track/free"
+        }
+    ]
+}

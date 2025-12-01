@@ -1,0 +1,53 @@
+{
+    "Álbum": "Locks",
+    "URL": "https://pharo.bandcamp.com/album/locks",
+    "Artista": "B",
+    "Editora": "B",
+    "Palavras Chave": [
+        "All",
+        "Hip Hop",
+        "Instrumental",
+        "Piano",
+        "R&B/Soul",
+        "Soul",
+        "beats",
+        "chill",
+        "late night",
+        "smooth",
+        "Leuven"
+    ],
+    "Preço": "Grátis",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Wiv Me",
+            "URL": "https://pharo.bandcamp.com/track/wiv-me"
+        },
+        {
+            "Número": 2,
+            "Título": "Last",
+            "URL": "https://pharo.bandcamp.com/track/last"
+        },
+        {
+            "Número": 3,
+            "Título": "Far Away",
+            "URL": "https://pharo.bandcamp.com/track/far-away-2"
+        },
+        {
+            "Número": 4,
+            "Título": "Midwar",
+            "URL": "https://pharo.bandcamp.com/track/midwar"
+        },
+        {
+            "Número": 5,
+            "Título": "Forget",
+            "URL": "https://pharo.bandcamp.com/track/forget"
+        },
+        {
+            "Número": 6,
+            "Título": "Infinite",
+            "URL": "https://pharo.bandcamp.com/track/infinite"
+        }
+    ]
+}

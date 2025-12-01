@@ -1,0 +1,40 @@
+{
+    "Álbum": "Your Mother's Love EP",
+    "URL": "https://drrecords1.bandcamp.com/album/your-mothers-love-ep",
+    "Artista": "Flybys",
+    "Editora": "DRrecords",
+    "Palavras Chave": [
+        "All",
+        "Alternative",
+        "East Los Angeles"
+    ],
+    "Preço": "5 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Your Mother's Love",
+            "URL": "https://drrecords1.bandcamp.com/track/your-mothers-love"
+        },
+        {
+            "Número": 2,
+            "Título": "Let Me Be Your Man",
+            "URL": "https://drrecords1.bandcamp.com/track/let-me-be-your-man"
+        },
+        {
+            "Número": 3,
+            "Título": "Get What You've Got",
+            "URL": "https://drrecords1.bandcamp.com/track/get-what-youve-got"
+        },
+        {
+            "Número": 4,
+            "Título": "Get Into My Car",
+            "URL": "https://drrecords1.bandcamp.com/track/get-into-my-car"
+        },
+        {
+            "Número": 5,
+            "Título": "We Could Go On",
+            "URL": "https://drrecords1.bandcamp.com/track/we-could-go-on"
+        }
+    ]
+}

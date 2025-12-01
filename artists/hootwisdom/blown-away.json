@@ -1,0 +1,35 @@
+{
+    "Álbum": "Blown Away",
+    "URL": "https://hootwisdom.bandcamp.com/album/blown-away",
+    "Artista": "Hoot/Wisdom Recordings",
+    "Editora": "Hoot/Wisdom Recordings",
+    "Palavras Chave": [
+        "All",
+        "Experimental",
+        "Boca Raton"
+    ],
+    "Preço": "2.99 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Bottles",
+            "URL": "https://hootwisdom.bandcamp.com/track/bottles"
+        },
+        {
+            "Número": 2,
+            "Título": "Indians",
+            "URL": "https://hootwisdom.bandcamp.com/track/indians"
+        },
+        {
+            "Número": 3,
+            "Título": "Insomniac",
+            "URL": "https://hootwisdom.bandcamp.com/track/insomniac"
+        },
+        {
+            "Número": 4,
+            "Título": "Blown Away",
+            "URL": "https://hootwisdom.bandcamp.com/track/blown-away"
+        }
+    ]
+}

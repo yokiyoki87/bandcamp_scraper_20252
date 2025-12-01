@@ -1,0 +1,69 @@
+{
+    "Álbum": "Shadows & Dust",
+    "URL": "https://bradellis.bandcamp.com/album/shadows-dust",
+    "Artista": "Brad Ellis",
+    "Editora": "Brad Ellis",
+    "Palavras Chave": [
+        "All",
+        "Atlanta"
+    ],
+    "Preço": "10 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Smoke & Mirrors",
+            "URL": "https://bradellis.bandcamp.com/track/smoke-mirrors"
+        },
+        {
+            "Número": 2,
+            "Título": "Frantic",
+            "URL": "https://bradellis.bandcamp.com/track/frantic"
+        },
+        {
+            "Número": 3,
+            "Título": "Whisper",
+            "URL": "https://bradellis.bandcamp.com/track/whisper"
+        },
+        {
+            "Número": 4,
+            "Título": "Pieces Of A Dream",
+            "URL": "https://bradellis.bandcamp.com/track/pieces-of-a-dream"
+        },
+        {
+            "Número": 5,
+            "Título": "Into The Madness",
+            "URL": "https://bradellis.bandcamp.com/track/into-the-madness"
+        },
+        {
+            "Número": 6,
+            "Título": "Vapor",
+            "URL": "https://bradellis.bandcamp.com/track/vapor"
+        },
+        {
+            "Número": 7,
+            "Título": "Chaos",
+            "URL": "https://bradellis.bandcamp.com/track/chaos"
+        },
+        {
+            "Número": 8,
+            "Título": "Shadows & Dust",
+            "URL": "https://bradellis.bandcamp.com/track/shadows-dust"
+        },
+        {
+            "Número": 9,
+            "Título": "Prague",
+            "URL": "https://bradellis.bandcamp.com/track/prague"
+        },
+        {
+            "Número": 10,
+            "Título": "Chasing The Darkness",
+            "URL": "https://bradellis.bandcamp.com/track/chasing-the-darkness"
+        },
+        {
+            "Número": 11,
+            "Título": "March To Bagdad",
+            "URL": "https://bradellis.bandcamp.com/track/march-to-bagdad"
+        }
+    ]
+}

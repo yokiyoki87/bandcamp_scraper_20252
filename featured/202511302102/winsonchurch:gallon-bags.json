@@ -1,0 +1,39 @@
+{
+    "Álbum": "Gallon Bags",
+    "URL": "https://winsonchurch.bandcamp.com/album/gallon-bags",
+    "Artista": "Church",
+    "Editora": "Church",
+    "Palavras Chave": [
+        "ALL",
+        "Washington D.C."
+    ],
+    "Preço": "20 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Gallon Bags",
+            "URL": "https://winsonchurch.bandcamp.com/track/gallon-bags"
+        },
+        {
+            "Número": 2,
+            "Título": "Olivia",
+            "URL": "https://winsonchurch.bandcamp.com/track/olivia"
+        },
+        {
+            "Número": 3,
+            "Título": "MAJOR",
+            "URL": "https://winsonchurch.bandcamp.com/track/major"
+        },
+        {
+            "Número": 4,
+            "Título": "God Father",
+            "URL": "https://winsonchurch.bandcamp.com/track/god-father"
+        },
+        {
+            "Número": 5,
+            "Título": "CALLING",
+            "URL": "https://winsonchurch.bandcamp.com/track/calling"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "Álbum": "Cuckoo Chaos Demos",
+    "URL": "https://theowlmag.bandcamp.com/album/cuckoo-chaos-demos",
+    "Artista": "TheOwlMag",
+    "Editora": "TheOwlMag",
+    "Palavras Chave": [
+        "All",
+        "Cuckoo Chaos",
+        "San Diego",
+        "demos",
+        "San Francisco"
+    ],
+    "Preço": "5 USD",
+    "Direitos Autorais": "All Rights Reserved",
+    "Faixas": [
+        {
+            "Número": 1,
+            "Título": "Jamb Song (demo)",
+            "URL": "https://theowlmag.bandcamp.com/track/jamb-song-demo"
+        },
+        {
+            "Número": 2,
+            "Título": "The Ballad of What Was (demo)",
+            "URL": "https://theowlmag.bandcamp.com/track/the-ballad-of-what-was-demo"
+        },
+        {
+            "Número": 3,
+            "Título": "Comes Before the Fall (demo)",
+            "URL": "https://theowlmag.bandcamp.com/track/comes-before-the-fall-demo"
+        }
+    ]
+}
